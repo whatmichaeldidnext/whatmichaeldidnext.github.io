@@ -3,5 +3,6 @@
   "name": "Infrastructure Modernisation",
   "description": "Replacing and improving legacy infrastructure to increase resilience, maintainability and long-term operational capability.",
   "status": "active",
-  "slug": "infrastructure-modernisation"
+  "slug": "infrastructure-modernisation",
+  "featured": true
 }

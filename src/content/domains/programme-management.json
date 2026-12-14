@@ -3,5 +3,6 @@
   "name": "Programme Management",
   "description": "Coordinating multiple related projects, governance and stakeholders to achieve strategic organisational outcomes.",
   "status": "active",
-  "slug": "programme-management"
+  "slug": "programme-management",
+  "featured": true
 }

@@ -10,7 +10,7 @@
     "emerging",
     "academic"
   ],
-  "featured": false,
+  "featured": true,
   "visibility": "public",
   "relatedDomains": [
     "data-security",

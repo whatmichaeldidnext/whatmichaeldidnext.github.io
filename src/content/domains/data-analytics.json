@@ -11,7 +11,7 @@
     "operational",
     "professional"
   ],
-  "featured": false,
+  "featured": true,
   "visibility": "public",
   "relatedDomains": [
     "business-analysis",

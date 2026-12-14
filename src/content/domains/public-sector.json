@@ -3,5 +3,6 @@
   "name": "Public Sector",
   "description": "Delivering technology and transformation initiatives that support government organisations and public services.",
   "status": "active",
-  "slug": "public-sector"
+  "slug": "public-sector",
+  "featured": true
 }

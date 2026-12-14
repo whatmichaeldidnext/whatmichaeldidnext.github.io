@@ -7,7 +7,7 @@ import { z } from "astro/zod";
  */
 
 const visibility = z
-	.enum(["public", "private", "restricted"])
+	.enum(["public", "private", "restricted", "redacted", "summary"])
 	.optional()
 	.default("public");
 
@@ -236,6 +236,46 @@ const organisations = defineCollection({
 });
 
 /**
+ * Evidence artifacts
+ *
+ * Deliverables produced on a project. Most are not publishable, so an
+ * artifact is listed by name and visibility rather than by link: the graph
+ * shows that evidence exists even where the document itself cannot be shared.
+ */
+
+const artifacts = defineCollection({
+	loader: glob({
+		base: "./src/content/artifacts",
+		pattern: "**/*.json",
+	}),
+	schema: baseEntity.extend({
+		type: optionalString,
+		status: optionalString,
+		url: optionalString,
+	}),
+});
+
+/**
+ * Qualifications
+ */
+
+const qualifications = defineCollection({
+	loader: glob({
+		base: "./src/content/qualifications",
+		pattern: "**/*.json",
+	}),
+	schema: baseEntity.extend({
+		awardingBody: optionalString,
+		level: optionalString,
+		awarded: optionalString,
+		expires: optionalString,
+		current: z.boolean().optional().default(false),
+		relatedSkills: stringArray,
+		relatedDomains: stringArray,
+	}),
+});
+
+/**
  * Blog
  */
 
@@ -277,4 +317,6 @@ export const collections = {
 	tools,
 	thinking,
 	organisations,
+	artifacts,
+	qualifications,
 };

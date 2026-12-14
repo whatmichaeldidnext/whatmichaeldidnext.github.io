@@ -11,7 +11,7 @@
     "methodology",
     "strategic"
   ],
-  "featured": false,
+  "featured": true,
   "visibility": "public",
   "relatedDomains": [
     "business-analysis",
