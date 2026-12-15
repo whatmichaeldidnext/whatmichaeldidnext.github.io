@@ -12,7 +12,8 @@ const EMPLOYERS = [
   { key: "tsa", name: "The Salvation Army, UK & Ireland Territory", role: "Senior Technical Project Manager", dates: "Dec 2023 – present" },
   { key: "daintta", name: "Daintta Ltd", role: "Consulting Technical Project Manager", dates: "Nov 2022 – Dec 2023" },
   { key: "lbth", name: "London Borough of Tower Hamlets", role: "Digital & Transformation Project Manager (maternity cover)", dates: "May 2021 – Nov 2022" },
-  { key: "bt", name: "BT Group", role: "Project Manager, BT Enterprise — previously Complex SIP & ITSM Delivery Manager, BT Retail", dates: "Jul 2016 – May 2021" },
+  { key: "bt-enterprise", name: "BT Enterprise", role: "Project Manager — voice, network and infrastructure", dates: "Jun 2018 – May 2021" },
+  { key: "bt-retail", name: "BT Retail", role: "Complex SIP & ITSM Delivery Manager", dates: "Jul 2016 – Jun 2018" },
   { key: "multi", name: "Across roles", role: "", dates: "" },
 ];
 
@@ -148,7 +149,7 @@ const payload = { statements, archetypes, employers: EMPLOYERS };
             let mine = picked
               .filter((s) => s.employer === emp.key)
               .sort((a, b) => (a.rank || 99) - (b.rank || 99))
-              .slice(0, emp.key === "multi" ? Math.min(2, cap) : cap);
+              .slice(0, emp.key === "multi" ? Math.min(3, cap) : cap);
             if (emp.key === "tsa" && document.getElementById("opt-coffee").checked && n !== 1) {
               mine = mine.concat([{ statement: COFFEE }]);
             }

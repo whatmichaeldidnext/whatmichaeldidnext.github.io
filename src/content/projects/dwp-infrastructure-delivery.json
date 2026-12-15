@@ -8,7 +8,7 @@
   "from": "2018-06-01",
   "to": "2021-05-15",
   "employer": {
-    "id": "bt-group",
+    "id": "bt-enterprise",
     "relationship": "employee",
     "roleTitle": "Project Manager, BT Enterprise"
   },
@@ -63,7 +63,8 @@
     "vendor-management",
     "risk-management",
     "delivery-leadership",
-    "project-reporting"
+    "project-reporting",
+    "business-case"
   ],
   "technologies": [
     "leased-lines",

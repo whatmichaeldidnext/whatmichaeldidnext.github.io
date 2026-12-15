@@ -56,7 +56,8 @@
     "ethical-risk-analysis",
     "process-design",
     "stakeholder-management",
-    "requirements-analysis"
+    "requirements-analysis",
+    "business-case"
   ],
   "technologies": [
     "microsoft-copilot",

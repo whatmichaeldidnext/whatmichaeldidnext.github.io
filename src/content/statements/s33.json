@@ -1,0 +1,19 @@
+{
+  "id": "s33",
+  "employer": "multi",
+  "rank": 3,
+  "statement": "Has owned the business case on every project delivered, across telecoms, consultancy, local government and the third sector - including the move-versus-stay-versus-do-nothing rationale behind an unplanned migration of 1,000 lines, and the whole-life cost position on an architecture recommendation that was declined and later vindicated by around 400 hours of manual work.",
+  "archetypes": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "relatedProjects": [
+    "legacy-pstn",
+    "network-readiness",
+    "crm-implementation",
+    "dwp-infrastructure-delivery"
+  ]
+}
