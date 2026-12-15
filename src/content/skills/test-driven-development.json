@@ -1,6 +1,6 @@
 {
   "id": "test-driven-development",
   "name": "Test-Driven Development",
-  "summary": "Applying test-first development practices to improve software quality and maintainability.",
+  "summary": "Writing tests ahead of implementation so behaviour is specified before it is built. Applied and evidenced across MSc coursework, where the method had to be demonstrated rather than claimed.",
   "slug": "test-driven-development"
 }

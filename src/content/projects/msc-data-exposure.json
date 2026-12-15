@@ -6,7 +6,7 @@
   "summary": "Designed and developed an ethically constrained proof-of-concept that explores how publicly available usernames can be used to infer relationships between social media platforms, data brokers and wider online identity through interactive graph visualisation.",
   "context": "Modern digital identities are distributed across hundreds of online services, many of which expose fragments of publicly accessible information. This research investigates how those fragments can be aggregated to better understand digital exposure while deliberately avoiding deterministic identification or encouraging misuse.",
   "challenge": "Design a research platform capable of visualising username-linked relationships across online services while balancing technical capability with ethical responsibility, privacy-by-design principles and misuse prevention.",
-  "approach": "Designed a modular Java application with a lightweight web interface, separating platform definitions from application logic to support extensibility. Implemented confidence-based inference rather than deterministic confirmation, applied constrained output techniques to reduce misuse potential and represented inferred relationships using an interactive knowledge graph.",
+  "approach": "Designed a modular Java application with a lightweight web interface, separating platform definitions from application logic to support extensibility. Development followed a test-driven method, which the course required to be demonstrated rather than asserted, across both the dissertation project and a software development and programming module. Implemented confidence-based inference rather than deterministic confirmation, applied constrained output techniques to reduce misuse potential, and represented inferred relationships using an interactive knowledge graph.",
   "role": [
     "Researcher",
     "Software Engineer",
@@ -66,7 +66,8 @@
     "user-experience-design",
     "ethical-risk-analysis",
     "web-ui",
-    "web-ux"
+    "web-ux",
+    "test-driven-development"
   ],
   "technologies": [
     "java",
