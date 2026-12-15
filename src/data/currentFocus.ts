@@ -1,10 +1,10 @@
 export const buildingItems = [
     {
         title: "Analogue Switch-Off Programme",
-        status: "In flight",
-        progress: 85,
+        status: "Residual",
+        progress: 95,
         description:
-            "Replacing the telecoms estate across around 800 sites. Residual lines sit with smaller providers; port requirements are being identified before committing in January.",
+            "Primary delivery complete across around 800 sites. Now in tweaks and adjustments: residual lines with smaller providers, and port requirements being identified before committing in January.",
     },
     {
         title: "Interactive Professional Portfolio",
