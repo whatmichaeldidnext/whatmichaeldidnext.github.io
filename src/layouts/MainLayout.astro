@@ -1,5 +1,5 @@
 ---
-const { wide = false } = Astro.props;
+const { wide = false, bare = false } = Astro.props;
 ---
 
 <div class="site-shell" id="site-shell">
@@ -49,13 +49,15 @@ const { wide = false } = Astro.props;
   </aside>
 
   <div class="page-column">
-    <main class:list={["content-frame", { "content-frame-wide": wide }]}>
+    <main class:list={["content-frame", { "content-frame-wide": wide, "content-bare": bare }]}>
       <slot />
     </main>
 
-    <footer>
-      <p>© {new Date().getFullYear()} Michael Charles</p>
-    </footer>
+    {!bare && (
+      <footer>
+        <p>© {new Date().getFullYear()} Michael Charles</p>
+      </footer>
+    )}
   </div>
 </div>
 
@@ -215,6 +217,7 @@ const { wide = false } = Astro.props;
   .page-column {
     min-width: 0;
     width: 100%;
+    min-height: 0;
   }
 
   .content-frame,
@@ -229,6 +232,22 @@ const { wide = false } = Astro.props;
 
   .content-frame-wide {
     width: min(100%, 1600px);
+  }
+
+  /*
+   * BARE MODE
+   *
+   * Drops the frame entirely so a page can fill its column edge to edge.
+   * Used by the experience graph, which is the page rather than content on one.
+   */
+  .content-bare {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    min-height: 0;
+    padding: 0;
+    margin-inline: 0;
+    overflow: hidden;
   }
 
   footer {
@@ -290,6 +309,13 @@ const { wide = false } = Astro.props;
 
   .sidebar-toggle:active {
     transform: scale(0.96);
+  }
+
+  /* bare mode must also win inside the mobile breakpoints below */
+  .content-frame.content-bare {
+    padding: 0;
+    width: 100%;
+    max-width: none;
   }
 
   @media (max-width: 900px) {

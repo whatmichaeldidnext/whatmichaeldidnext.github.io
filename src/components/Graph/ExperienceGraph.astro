@@ -34,97 +34,108 @@ const graphData = {
 ---
 
 <div class="graph-wrapper">
-  <div class="graph-panel-header">
-    <div class="graph-controls">
-      <label for="graph-search">Search the graph</label>
+  <div id="experience-graph"></div>
+
+  <div class="graph-overlays">
+    <section class="graph-panel graph-panel--explore" aria-label="Explore the graph">
+      <p class="panel-eyebrow">Experience graph</p>
+      <h1>Pull on any thread</h1>
+      <p class="panel-note">
+        Every project, domain, skill and piece of evidence, and the links between
+        them. Search, filter, or double-click a node to open its page.
+      </p>
+
+      <label for="graph-search" class="graph-sr-only">Search the graph</label>
       <input
         id="graph-search"
         type="search"
-        placeholder="Search visible projects, domains, skills or tools..."
+        placeholder="Search the graph…"
       />
-    </div>
+    </section>
 
-    <div class="graph-legend" aria-label="Graph filters">
-      <button
-        class="legend-filter active"
-        type="button"
-        data-type="project"
-        aria-pressed="true"
-      >
-        <i class="legend-dot legend-project"></i>Project
+    <section class="graph-panel graph-panel--filters" aria-label="Graph filters">
+      <h2>Nodes</h2>
+
+      <div class="graph-legend">
+        <button
+          class="legend-filter active"
+          type="button"
+          data-type="project"
+          aria-pressed="true"
+        >
+          <i class="legend-dot legend-project"></i>Project
+        </button>
+        <button
+          class="legend-filter active"
+          type="button"
+          data-type="domain"
+          aria-pressed="true"
+        >
+          <i class="legend-dot legend-domain"></i>Domain
+        </button>
+        <button
+          class="legend-filter"
+          type="button"
+          data-type="skill"
+          aria-pressed="false"
+        >
+          <i class="legend-dot legend-skill"></i>Skill
+        </button>
+        <button
+          class="legend-filter"
+          type="button"
+          data-type="tool"
+          aria-pressed="false"
+        >
+          <i class="legend-dot legend-tool"></i>Tool
+        </button>
+        <button
+          class="legend-filter"
+          type="button"
+          data-type="technology"
+          aria-pressed="false"
+        >
+          <i class="legend-dot legend-technology"></i>Technology
+        </button>
+        <button
+          class="legend-filter"
+          type="button"
+          data-type="thinking"
+          aria-pressed="false"
+        >
+          <i class="legend-dot legend-thinking"></i>Thinking
+        </button>
+        <button
+          class="legend-filter"
+          type="button"
+          data-type="artifact"
+          aria-pressed="false"
+        >
+          <i class="legend-dot legend-artifact"></i>Evidence
+        </button>
+        <button
+          class="legend-filter"
+          type="button"
+          data-type="qualification"
+          aria-pressed="false"
+        >
+          <i class="legend-dot legend-qualification"></i>Qualification
+        </button>
+      </div>
+    </section>
+
+    <aside id="graph-popup" class="graph-panel graph-popup hidden" aria-live="polite">
+      <button id="graph-popup-close" class="graph-popup-close" type="button">
+        ×
       </button>
-      <button
-        class="legend-filter active"
-        type="button"
-        data-type="domain"
-        aria-pressed="true"
-      >
-        <i class="legend-dot legend-domain"></i>Domain
-      </button>
-      <button
-        class="legend-filter"
-        type="button"
-        data-type="skill"
-        aria-pressed="false"
-      >
-        <i class="legend-dot legend-skill"></i>Skill
-      </button>
-      <button
-        class="legend-filter"
-        type="button"
-        data-type="tool"
-        aria-pressed="false"
-      >
-        <i class="legend-dot legend-tool"></i>Tool
-      </button>
-      <button
-        class="legend-filter"
-        type="button"
-        data-type="technology"
-        aria-pressed="false"
-      >
-        <i class="legend-dot legend-technology"></i>Technology
-      </button>
-      <button
-        class="legend-filter"
-        type="button"
-        data-type="thinking"
-        aria-pressed="false"
-      >
-        <i class="legend-dot legend-thinking"></i>Thinking
-      </button>
-      <button
-        class="legend-filter"
-        type="button"
-        data-type="artifact"
-        aria-pressed="false"
-      >
-        <i class="legend-dot legend-artifact"></i>Evidence
-      </button>
-      <button
-        class="legend-filter"
-        type="button"
-        data-type="qualification"
-        aria-pressed="false"
-      >
-        <i class="legend-dot legend-qualification"></i>Qualification
-      </button>
-    </div>
+
+      <div id="graph-popup-content">
+        <p class="panel-eyebrow">Selected item</p>
+        <h2>Nothing selected</h2>
+        <p>Click a node in the graph to see more detail.</p>
+      </div>
+    </aside>
   </div>
-
-  <div id="experience-graph"></div>
-
-  <aside id="graph-popup" class="graph-popup hidden" aria-live="polite">
-    <button id="graph-popup-close" class="graph-popup-close" type="button">
-      ×
-    </button>
-
-    <div id="graph-popup-content">
-      <p class="panel-eyebrow">Selected item</p>
-      <h2>Nothing selected</h2>
-      <p>Click a node in the graph to see more detail.</p>
-    </div>
-  </aside>
 </div>
 
 <script
@@ -1295,53 +1306,147 @@ const graphData = {
 </script>
 
 <style>
+  /*
+   * UNFRAMED GRAPH STAGE
+   *
+   * The canvas fills its column and every control floats above it, so the
+   * graph is the page rather than a widget sitting inside one.
+   */
+
   .graph-wrapper {
+    --panel-offset: 1rem;
+    --panel-radius: 8px;
+    --panel-surface: rgba(15, 23, 42, 0.86);
+    --panel-divider: rgba(255, 255, 255, 0.08);
+
     position: relative;
-    overflow: hidden;
     width: 100%;
-    border: 1px solid #334155;
-    border-radius: 12px;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 0;
     background: #020617;
   }
 
-  .graph-panel-header {
-    display: grid;
-    gap: 0.85rem;
-    padding: 1rem;
-    border-bottom: 1px solid #334155;
-    background: rgba(15, 23, 42, 0.72);
+  /* The overlay layer must not intercept pans and drags. */
+  .graph-overlays {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
   }
 
-  .graph-controls label {
-    display: block;
-    margin-bottom: 0.5rem;
-    color: #cbd5e1;
+  .graph-panel {
+    position: absolute;
+    /* global section styling would otherwise push these out of place */
+    margin: 0;
+    border: 0;
+    border-radius: var(--panel-radius);
+    background: var(--panel-surface);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 0.75rem 0.85rem;
+    color: #94a3b8;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    pointer-events: auto;
+  }
+
+  .graph-panel--explore {
+    top: var(--panel-offset);
+    left: var(--panel-offset);
+    width: clamp(260px, 24vw, 360px);
+  }
+
+  .graph-panel--explore h1 {
+    margin: 0 0 0.3rem;
+    color: #e2e8f0;
+    font-size: 1.05rem;
     font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .graph-panel .panel-eyebrow {
+    margin: 0 0 0.2rem;
+    color: #38bdf8;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+  }
+
+  .panel-note {
+    margin: 0 0 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .graph-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
   }
 
   #graph-search {
     width: 100%;
-    max-width: 520px;
-    padding: 0.75rem 1rem;
+    padding: 0.5rem 0.65rem;
     border: 1px solid #334155;
-    border-radius: 8px;
-    background: #020617;
+    border-radius: 6px;
+    background: rgba(2, 6, 23, 0.75);
     color: #e5e7eb;
+    font: inherit;
+  }
+
+  #graph-search:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 1px;
   }
 
   #graph-search::placeholder {
     color: #64748b;
   }
 
+  .graph-panel--filters {
+    left: var(--panel-offset);
+    bottom: var(--panel-offset);
+    width: clamp(170px, 15vw, 215px);
+  }
+
+  .graph-panel--filters h2 {
+    margin: 0 0 0.4rem;
+    color: #e2e8f0;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
   .graph-legend {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem 1rem;
+    flex-direction: column;
+    gap: 0.1rem;
     color: #94a3b8;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.68rem;
     text-transform: uppercase;
     letter-spacing: 0.06em;
+  }
+
+  #experience-graph {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    pointer-events: auto;
   }
 
   .legend-dot {
@@ -1384,28 +1489,15 @@ const graphData = {
     color: #fb7185;
   }
 
-  #experience-graph {
-    width: 100%;
-    height: clamp(360px, 52vh, 560px);
-    background: #020617;
-    border: 0;
-    border-radius: 0;
-    pointer-events: auto;
-  }
-
   .graph-popup {
-    position: absolute;
-    right: 1rem;
-    bottom: 1rem;
-    z-index: 10;
-    width: min(360px, calc(100% - 2rem));
-    max-height: 560px;
+    top: var(--panel-offset);
+    right: var(--panel-offset);
+    width: clamp(240px, 22vw, 330px);
+    max-height: calc(100% - (var(--panel-offset) * 2));
     overflow-y: auto;
-    border: 1px solid #334155;
-    border-radius: 14px;
-    background: #111827;
-    padding: 1.25rem;
-    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+    scrollbar-width: thin;
+    scrollbar-color: #475569 transparent;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
   }
 
   .graph-popup.hidden {
@@ -1435,31 +1527,44 @@ const graphData = {
     padding-right: 1.75rem;
   }
 
-  .graph-popup h2 {
-    margin-top: 0.25rem;
+  .graph-popup :global(h2) {
+    /* a floating panel is narrow; the global h2 scale overflows it */
+    margin: 0.2rem 2rem 0.5rem 0;
     color: #bfdbfe;
-  }
-
-  .graph-popup h3 {
-    margin-top: 1.25rem;
-    margin-bottom: 0.4rem;
-    color: #e5e7eb;
     font-size: 1rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
   }
 
-  .graph-popup p {
+  .graph-popup :global(h3) {
+    margin-top: 0.9rem;
+    margin-bottom: 0.3rem;
+    color: #e5e7eb;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+
+  .graph-popup :global(p),
+  .graph-popup :global(li) {
+    font-size: 0.82rem;
+    overflow-wrap: anywhere;
+  }
+
+  .graph-popup :global(p) {
     color: #cbd5e1;
   }
 
-  .graph-popup ul {
+  .graph-popup :global(ul) {
     padding-left: 1.25rem;
   }
 
-  .graph-popup li {
+  .graph-popup :global(li) {
     margin-bottom: 0.35rem;
   }
 
-  .graph-popup a {
+  .graph-popup :global(a) {
     color: #93c5fd;
   }
 
@@ -1483,64 +1588,88 @@ const graphData = {
   }
 
   .legend-filter {
-    display: inline-flex;
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr);
     align-items: center;
-    gap: 0.4rem;
-    border: 1px solid #334155;
-    border-radius: 999px;
-    background: #020617;
+    gap: 0.45rem;
+    width: 100%;
+    padding: 0.28rem 0.3rem;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
     color: #64748b;
-    padding: 0.4rem 0.65rem;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
+    font: inherit;
+    text-align: left;
     cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+  }
+
+  .legend-filter .legend-dot {
+    opacity: 0.45;
+    transition: opacity 0.12s ease;
   }
 
   .legend-filter.active {
-    color: #e5e7eb;
-    border-color: currentColor;
-    background: rgba(15, 23, 42, 0.95);
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .legend-filter.active .legend-dot {
+    opacity: 1;
   }
 
   .legend-filter:hover {
     color: #cbd5e1;
+    background: rgba(255, 255, 255, 0.04);
   }
 
-  @media (max-width: 700px) {
+  .legend-filter:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 1px;
+  }
+
+  @media (max-width: 900px) {
     .graph-wrapper {
-      margin-inline: 0;
+      --panel-offset: 0.6rem;
     }
 
-    .graph-panel-header {
-      padding: 0.75rem;
+    .graph-panel--explore {
+      /* clear the floating sidebar toggle, which sits at the top left */
+      top: calc(var(--panel-offset) + 2.9rem);
+      width: calc(100% - (var(--panel-offset) * 2));
+    }
+
+    .graph-panel--explore h1,
+    .panel-note {
+      display: none;
+    }
+
+    .graph-panel--filters {
+      right: var(--panel-offset);
+      width: auto;
     }
 
     .graph-legend {
+      flex-direction: row;
       flex-wrap: nowrap;
       overflow-x: auto;
-      gap: 0.5rem;
-      padding-bottom: 0.35rem;
+      gap: 0.4rem;
     }
 
     .legend-filter {
+      /* the column rule sets width:100%, which collapses a horizontal row */
       flex: 0 0 auto;
-    }
-
-    #experience-graph {
-      height: clamp(340px, 48svh, 460px);
-      min-height: 0;
-      max-height: none;
+      width: auto;
+      padding-right: 0.5rem;
     }
 
     .graph-popup {
-      position: fixed;
-      left: 0.75rem;
-      right: 0.75rem;
-      bottom: 0.75rem;
+      top: auto;
+      left: var(--panel-offset);
+      right: var(--panel-offset);
+      bottom: 4.2rem;
       width: auto;
-      max-height: 54svh;
+      max-height: 45svh;
     }
   }
 </style>

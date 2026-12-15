@@ -1,26 +1,12 @@
 ---
-import {
-  BaseLayout,
-  MainLayout,
-  ExperienceGraph,
-  } from "../components";
+import { BaseLayout, MainLayout, ExperienceGraph } from "../components";
 ---
 
-<BaseLayout title="Experience Graph | Michael Charles Portfolio">
-<MainLayout>
-  <h2>Experience Graph</h2>
-
-  <p>
-    Explore how my projects, skills, domains and tools connect. Search, highlight, or double-click a node to open its page.
-  </p>
-
-  <ExperienceGraph />
-</MainLayout>
+<BaseLayout
+  title="Experience Graph | Michael Charles"
+  description="Every project, domain, skill and piece of evidence, and the links between them."
+>
+  <MainLayout bare>
+    <ExperienceGraph />
+  </MainLayout>
 </BaseLayout>
-
-<style>
-  .graph-page {
-    width: min(100%, 1600px);
-    margin-inline: auto;
-  }
-</style>
