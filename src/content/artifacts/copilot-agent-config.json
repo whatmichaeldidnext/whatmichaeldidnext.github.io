@@ -1,0 +1,9 @@
+{
+  "id": "copilot-agent-config",
+  "name": "PMO Agent Configuration",
+  "type": "configuration",
+  "summary": "Copilot agent definitions exposing PMO templates and processes, with grounding data deliberately scoped.",
+  "status": "completed",
+  "visibility": "private",
+  "url": ""
+}

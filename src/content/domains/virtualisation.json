@@ -1,0 +1,17 @@
+{
+  "id": "virtualisation",
+  "name": "Virtualisation & Self-Hosting",
+  "slug": "virtualisation",
+  "description": "Hypervisors, clustering, containerisation and the self-hosted infrastructure used to keep hands-on with the technology.",
+  "discipline": "technology",
+  "category": [
+    "technical"
+  ],
+  "featured": false,
+  "visibility": "public",
+  "relatedDomains": [
+    "network-infrastructure",
+    "infrastructure-modernisation",
+    "cybersecurity"
+  ]
+}

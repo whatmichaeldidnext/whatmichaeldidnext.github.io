@@ -1,0 +1,6 @@
+{
+  "id": "data-migration",
+  "name": "Data Migration",
+  "summary": "Moving data between systems with extract, transform and load processes, and verifying the models still hold as sources change.",
+  "slug": "data-migration"
+}

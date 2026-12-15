@@ -1,0 +1,6 @@
+{
+  "id": "proxmox",
+  "name": "Proxmox",
+  "summary": "Hypervisor management interface for a clustered virtualisation estate.",
+  "slug": "proxmox"
+}

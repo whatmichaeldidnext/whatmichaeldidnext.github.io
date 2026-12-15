@@ -1,0 +1,11 @@
+{
+  "id": "personal",
+  "name": "Personal Projects",
+  "summary": "Self-directed work: the home lab, this portfolio, and the research and side projects that sit outside paid employment.",
+  "category": "personal",
+  "location": "Brentwood, Essex",
+  "relationship": "Personal project",
+  "role": "Owner",
+  "featured": false,
+  "visibility": "public"
+}

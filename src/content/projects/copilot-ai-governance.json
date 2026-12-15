@@ -1,0 +1,85 @@
+{
+  "id": "copilot-ai-governance",
+  "title": "AI Governance & PMO Copilot Agents",
+  "slug": "copilot-ai-governance",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": true,
+  "from": "2025-01-01",
+  "to": "2025-07-01",
+  "employer": {
+    "id": "the-salvation-army-uk-ireland",
+    "relationship": "ftc employee",
+    "roleTitle": "Senior Technical Project Manager"
+  },
+  "summary": "Drafted the organisation's first AI Data Protection Impact Assessment, in conference with information security and legal, where no AI policy or approval route previously existed - alongside the Copilot agents that prompted it. The DPIA remains the basis of current policy after subsequent amendment; the agents were the smaller half of the work.",
+  "context": "The deliverable was a set of Copilot agents exposing PMO function, templates and processes to the wider projects team. It was the organisation's first such deployment, and AI policy and approval routes were loose to non-existent at the point it started.",
+  "challenge": "Two failure modes govern a first Copilot deployment. The first is governance: deploying generative AI into an organisation with no impact assessment, no approval route and no policy. The second is permission inheritance - Copilot surfaces whatever a user can already reach, which in most tenants means immediate exposure of years of over-sharing.",
+  "approach": "Produced the first drafts of an AI DPIA with information security and legal rather than treating governance as a downstream formality. Grounding data was deliberately scoped to PMO templates and processes, with no initial access to historical delivery data, specifically to avoid exposing sensitive material. The permission-inheritance exposure was pre-empted rather than survived: the failure mode was known going in and mitigated by technical resource before deployment.",
+  "role": [
+    "Senior Technical Project Manager",
+    "Product Owner",
+    "Information Governance Lead"
+  ],
+  "outcome": "The DPIA was developed further after the project closed and remains the basis of the organisation's AI governance. The agent deployment was the first in the organisation and was followed by deployments in other functions.",
+  "impact": {
+    "whyItMattered": "The agents live or die on adoption data. The governance does not: the DPIA exists and is in use whether or not the agents were taken up, and an organisation's first AI impact assessment is a considerably more durable artefact than a set of agents.",
+    "publicValue": [
+      "A charity's AI governance baseline established before deployment rather than after an incident",
+      "Sensitive operational material kept out of generative AI grounding data by design"
+    ],
+    "organisationalValue": [
+      "First AI DPIA for the organisation, still the basis of current policy after amendment",
+      "Grounding data scoped to templates and processes, with no access to historical delivery data",
+      "Permission-inheritance exposure mitigated before deployment rather than discovered afterwards",
+      "First agent deployment in the organisation, followed by others in further functions"
+    ],
+    "stakeholders": [
+      "Information security",
+      "Legal",
+      "Projects team",
+      "IT leadership"
+    ]
+  },
+  "lessons": "Pushing for a policy to exist is not the same as ensuring the policy is any good. The thing worth specifying next time is the review and assurance requirement alongside the ask, not just the ask.",
+  "domains": [
+    "ai-governance",
+    "data-security",
+    "cybersecurity",
+    "pmo",
+    "organisational-development",
+    "digital-transformation"
+  ],
+  "skills": [
+    "information-governance",
+    "governance",
+    "ethical-risk-analysis",
+    "process-design",
+    "stakeholder-management",
+    "requirements-analysis"
+  ],
+  "technologies": [
+    "microsoft-copilot",
+    "sharepoint",
+    "entra"
+  ],
+  "tools": [
+    "sharepoint",
+    "entra"
+  ],
+  "thinking": [
+    "responsible-ai",
+    "privacy-by-design",
+    "security-by-design",
+    "outlives-the-project",
+    "human-centred-security"
+  ],
+  "artifacts": [
+    "ai-dpia",
+    "copilot-agent-config"
+  ],
+  "relatedProjects": [
+    "pmo-framework",
+    "asset-inventory"
+  ]
+}

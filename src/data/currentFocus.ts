@@ -1,24 +1,24 @@
 export const buildingItems = [
     {
-        title: "Hybrid Pentesting Framework",
-        status: "Research",
-        progress: 30,
+        title: "Analogue Switch-Off Programme",
+        status: "In flight",
+        progress: 85,
         description:
-            "Exploring Java and Python approaches to ethical OSINT, username exposure, and graph-based risk visualisation.",
-    },
-    {
-        title: "MSc Project: Graph-Based Visualisation of Username-Linked Data Exposure",
-        status: "Research",
-        progress: 25,
-        description:
-            "Designing and developing an ethically constrained research platform that visualises relationships between usernames, social media platforms and data brokers using graph-based analysis and interactive data visualisation.",
+            "Replacing the telecoms estate across around 800 sites. Residual lines sit with smaller providers; port requirements are being identified before committing in January.",
     },
     {
         title: "Interactive Professional Portfolio",
         status: "Continuous",
         progress: 95,
         description:
-            "Designing an explorable professional profile that connects projects, skills, outcomes, and evidence.",
+            "This site. An explorable professional profile that connects projects, skills, outcomes and evidence, rather than a static CV.",
+    },
+    {
+        title: "Home Lab",
+        status: "Continuous",
+        progress: 70,
+        description:
+            "Four-node Proxmox cluster, Docker, Pi-hole and Prometheus. Rebuilt roughly as often as it is finished.",
     },
     {
         title: "1000pt combat ready Ork army (Warhammer 40k)",
@@ -30,12 +30,10 @@ export const buildingItems = [
 ];
 
 export const exploringItems = [
-    "MSc Computer Science with cybersecurity focus",
-    "Graph-driven portfolio design",
-    "AI-assisted development workflows",
+    "TOGAF, and the route toward enterprise architecture",
+    "AI governance and assurance in the public and third sectors",
+    "Graph-driven approaches to professional evidence",
     "Self-hosted infrastructure and observability",
     "Rust and modern systems programming",
     "Red-team strategies & Blue-team response",
-    "Techniques for storytelling in Gaming"
-
 ];

@@ -1,0 +1,77 @@
+{
+  "id": "bt-retail-delivery",
+  "title": "Complex SIP & ITSM Delivery",
+  "slug": "bt-retail-delivery",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "from": "2016-07-01",
+  "to": "2018-06-01",
+  "employer": {
+    "id": "bt-group",
+    "relationship": "employee",
+    "roleTitle": "Complex SIP & ITSM Delivery Manager"
+  },
+  "summary": "The connection between end customers, the sales channel and engineering teams on complex SIP and ITSM delivery - responsible for correct sequencing and for keeping all three parties aligned on it. Recognised with an internal performance award as one of ten recipients across a BT workforce of around 105,800.",
+  "context": "First role after graduating, and a return to BT after an earlier pre-university role in Sales. Sales teams optimised for hitting a number; delivery optimised for whether the work landed. The two were treated as being in tension.",
+  "challenge": "Sequence complex SIP and ITSM delivery correctly across three parties with different incentives, while the prevailing assumption held that commercial performance and customer outcome traded against each other.",
+  "approach": "Optimised for whether the whole thing joined up rather than for any single party's measure, and found that joining it up properly produced both more revenue-add and a better customer proposition - the apparent tension was false. Also identified patterns in how work arrived and streamlined the process around them.",
+  "role": [
+    "Delivery Manager",
+    "Project Coordinator",
+    "Customer Liaison"
+  ],
+  "outcome": "Top performer simultaneously across customer satisfaction, after-sales revenue and delivery volume - three measures that normally trade against one another. Recognised with an internal BT performance award as one of ten recipients across a workforce of around 105,800, and subsequently identified for promotion.",
+  "impact": {
+    "whyItMattered": "Topping customer satisfaction, after-sales revenue and volume at the same time is the evidence for the insight rather than a list of three good results. It is also where a decade-long specialism in voice and network infrastructure began: working across different products moved the job from assessing a phone system to assessing a phone system and the network infrastructure underneath it.",
+    "publicValue": [
+      "Better-sequenced delivery and clearer expectations for end customers"
+    ],
+    "organisationalValue": [
+      "Top performer across customer satisfaction, after-sales revenue and delivery volume concurrently",
+      "Internal BT performance award, one of ten recipients across a workforce of around 105,800",
+      "Identified for promotion on the strength of the role",
+      "Process streamlining around observed patterns in incoming work"
+    ],
+    "stakeholders": [
+      "End customers",
+      "Sales channel",
+      "Engineering teams",
+      "Service management"
+    ]
+  },
+  "lessons": "Commercial performance and customer outcome were assumed to be in tension and were not. Finding that out in a first graduate role is the reason commercial arrangements still read differently here than they do to most delivery managers.",
+  "domains": [
+    "telecoms",
+    "ip-comms",
+    "service-transition",
+    "commercial-management",
+    "project-management",
+    "vendor-relations"
+  ],
+  "skills": [
+    "delivery-leadership",
+    "stakeholder-management",
+    "service-transition",
+    "process-design",
+    "technical-coordination",
+    "project-reporting"
+  ],
+  "technologies": [
+    "sip",
+    "voip"
+  ],
+  "tools": [
+    "excel",
+    "ms-project"
+  ],
+  "thinking": [
+    "customer-centric",
+    "continuous-improvement",
+    "operational-excellence",
+    "systems-thinking"
+  ],
+  "relatedProjects": [
+    "dwp-infrastructure-delivery"
+  ]
+}

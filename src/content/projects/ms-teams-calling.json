@@ -42,7 +42,7 @@
   },
   "lessons": "Enterprise communications projects are organisational change programmes rather than technology deployments. Sustainable adoption depends on aligning technology, operational processes, governance and user experience throughout the transformation journey.",
   "status": "completed",
-  "featured": true,
+  "featured": false,
   "from": "2023-12-01",
   "to": "2024-05-01",
   "employer": {

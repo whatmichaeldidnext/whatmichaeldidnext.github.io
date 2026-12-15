@@ -1,0 +1,70 @@
+{
+  "id": "hocs-requirements",
+  "title": "Home Office Cyber Risk Reporting - Requirements & Early Design",
+  "slug": "hocs-requirements",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": true,
+  "from": "2022-11-05",
+  "to": "2023-12-05",
+  "employer": {
+    "id": "daintta",
+    "relationship": "employee",
+    "roleTitle": "Consulting Technical Project Manager"
+  },
+  "summary": "Early requirements gathering and archetyping for deliverables into Home Office cyber security reporting - extracting requirements the client could not define unaided, then specifying and translating them for development teams working outside the client environment.",
+  "context": "Consulting delivery into Home Office Cyber Security. The people with the problem could not fully articulate it; the people who could build the answer sat outside the client environment and could not see the context. Reporting ran to both Home Office departmental leads and consultancy leadership, two audiences with different interests and not always in the same room.",
+  "challenge": "Work across a security boundary in both directions: draw out requirements from stakeholders who could not specify them for themselves, and express them precisely enough for teams who would never see the environment they were building for.",
+  "approach": "Ran early requirements elicitation and archetyped deliverables so that intent could be agreed before anything was built. Translated agreed requirements into specifications development teams could work against, and held dual reporting lines to departmental and consultancy leadership throughout.",
+  "role": [
+    "Consulting Technical Project Manager",
+    "Business Analyst",
+    "Requirements Lead"
+  ],
+  "outcome": "Requirements and early design artefacts that let development proceed against agreed intent rather than assumption. This engagement is described at the level of activity and process only; technologies, systems, findings and architecture are not discussed.",
+  "impact": {
+    "whyItMattered": "Defining what done means when the client cannot is the harder half of delivery, and it is the part that determines whether anything built afterwards is the right thing. Across three organisations this has been the most consistent contribution.",
+    "publicValue": [
+      "Supported cyber risk reporting capability within a central government department"
+    ],
+    "organisationalValue": [
+      "Requirements extracted from stakeholders unable to specify them unaided",
+      "Specifications translated for development teams outside the client environment",
+      "Dual reporting held to both departmental and consultancy leadership"
+    ],
+    "stakeholders": [
+      "Home Office departmental leads",
+      "Consultancy leadership",
+      "Development teams"
+    ]
+  },
+  "lessons": "Working across a boundary where neither side can see the other makes the translation layer the whole job. It is also the reason the role is poorly described by whatever got built at the end of it.",
+  "domains": [
+    "cybersecurity",
+    "government",
+    "public-sector",
+    "consultancy",
+    "business-analysis",
+    "project-management"
+  ],
+  "skills": [
+    "requirements-elicitation",
+    "requirements-analysis",
+    "business-analysis",
+    "stakeholder-management",
+    "technical-documentation",
+    "project-reporting"
+  ],
+  "thinking": [
+    "defining-done",
+    "systems-thinking",
+    "evidence-based-engineering",
+    "security-by-design"
+  ],
+  "artifacts": [
+    "requirements-catalogue"
+  ],
+  "relatedProjects": [
+    "pmo-framework"
+  ]
+}

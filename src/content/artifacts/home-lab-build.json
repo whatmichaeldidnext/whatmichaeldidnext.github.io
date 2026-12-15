@@ -1,0 +1,9 @@
+{
+  "id": "home-lab-build",
+  "name": "Home Lab Build Notes",
+  "type": "document",
+  "summary": "Build and configuration notes for a four-node Proxmox cluster and the services running on it.",
+  "status": "completed",
+  "visibility": "public",
+  "url": ""
+}

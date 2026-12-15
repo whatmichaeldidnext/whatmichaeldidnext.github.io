@@ -1,0 +1,9 @@
+{
+  "id": "architecture-decision-record",
+  "name": "Architecture Decision Record",
+  "type": "document",
+  "summary": "Recorded recommendation, the decision taken, and the whole-life cost position argued at the time.",
+  "status": "completed",
+  "visibility": "private",
+  "url": ""
+}

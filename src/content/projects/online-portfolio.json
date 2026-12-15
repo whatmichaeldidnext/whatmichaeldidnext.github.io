@@ -42,7 +42,7 @@
   },
   "lessons": "A strong portfolio needs an underlying information architecture as much as visual design. Modelling content as connected records makes the site more flexible, but it also requires careful naming, consistent IDs, controlled vocabularies and a clear distinction between primary categories and related themes. The project also highlighted the value of designing for future extension: timeline views, graph navigation, tailored CV generation and AI-assisted exploration are easier to add when the content model is clean from the beginning.",
   "status": "active",
-  "featured": true,
+  "featured": false,
   "from": "2026-06-01",
   "to": "2026-07-06",
   "employer": {
@@ -51,13 +51,11 @@
     "roleTitle": "Portfolio Owner / Designer / Developer"
   },
   "domains": [
-    "information-architecture",
-    "web-dev",
+    "software-dev",
     "data-architecture",
     "knowledge-graphs",
     "project-management",
-    "product-ownership",
-    "cybersec",
+    "cybersecurity",
     "software-dev",
     "research",
     "web-2.0",
@@ -66,21 +64,14 @@
   "skills": [
     "technical-writing",
     "system-design",
-    "system-thinking",
-    "content-modelling",
-    "information-architecture",
-    "json-schema",
-    "frontend-dev",
-    "web-ux",
-    "project-storytelling",
-    "ddd"
+    "web-development",
+    "web-ux"
   ],
   "technologies": [
     "json",
     "html",
     "css",
-    "javascript",
-    "cms"
+    "javascript"
   ],
   "tools": [
     "pages-cms",
@@ -91,28 +82,23 @@
   ],
   "thinking": [
     "systems-thinking",
-    "evidence-based-profile",
-    "portfolio-first-cv-second",
-    "graph-driven-design",
-    "content-as-data",
-    "explorable-professional-profile",
-    "user-centred-communication"
+    "outlives-the-project",
+    "knowledge-graphs",
+    "information-architecture",
+    "customer-centric"
   ],
   "artifacts": [
     "portfolio-content-model",
-    "projects-collection-schema",
-    "thinking-collection-schema",
-    "homepage-timeline",
     "experience-graph",
-    "project-case-study-template",
-    "portfolio-navigation-model"
+    "experience-graph",
+    "project-case-study-template"
   ],
   "qualifications": [
     "msc-computer-science"
   ],
   "relatedProjects": [
-    "username-exposure-graph",
-    "home-server-security-model"
+    "msc-data-exposure",
+    "home-lab"
   ],
   "links": [
     {

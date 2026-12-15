@@ -1,0 +1,15 @@
+{
+  "id": "comptia-security-plus",
+  "name": "CompTIA Security+",
+  "awardingBody": "CompTIA",
+  "level": "Professional Certification",
+  "summary": "Vendor-neutral certification covering threats and vulnerabilities, architecture and design, identity and access management, risk management and cryptography.",
+  "current": true,
+  "featured": false,
+  "visibility": "public",
+  "relatedDomains": [
+    "cybersecurity",
+    "network-security",
+    "data-security"
+  ]
+}

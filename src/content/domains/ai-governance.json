@@ -1,0 +1,18 @@
+{
+  "id": "ai-governance",
+  "name": "AI Governance",
+  "slug": "ai-governance",
+  "description": "Use-case definition, data scoping, impact assessment and approval routes for AI deployment inside an organisation.",
+  "discipline": "technology",
+  "category": [
+    "methodology",
+    "emerging"
+  ],
+  "featured": false,
+  "visibility": "public",
+  "relatedDomains": [
+    "data-security",
+    "cybersecurity",
+    "organisational-development"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "dwp-infrastructure-delivery",
+  "title": "DWP Voice, Network & Infrastructure Portfolio",
+  "slug": "dwp-infrastructure-delivery",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": true,
+  "from": "2018-06-01",
+  "to": "2021-05-15",
+  "employer": {
+    "id": "bt-group",
+    "relationship": "employee",
+    "roleTitle": "Project Manager, BT Enterprise"
+  },
+  "summary": "Three years delivering voice, network and infrastructure projects into the Department for Work and Pensions - around six concurrent projects at any time, roughly 70 across the period, ranging from a single line into a satellite office to comprehensive leased-line infrastructure overhauls.",
+  "context": "A portfolio delivering into DWP, a high-profile BT customer. Two distinct modes of engagement ran alongside each other: direct delivery leading internal BT resources, and consultative support helping the client organise requirements for work BT did not supply but had more experience of managing.",
+  "challenge": "Hold throughput across around six concurrent projects of two to three months each while the individual pieces ranged from trivial to major - project value ran from roughly £1,500 a year to the equivalent of around £12M annualised, depending entirely on client requirement.",
+  "approach": "Ran direct delivery and consultative support as separate disciplines. The consultative half carried no commercial self-interest: structuring work that would generate no revenue for the employer, which is a different skill from delivery and the thing that built client trust. PRINCE2 Foundation and Practitioner and the APM qualifications were taken within the first four months in post.",
+  "role": [
+    "Project Manager",
+    "Client Services Project Manager",
+    "Stakeholder Manager",
+    "Technical Coordinator"
+  ],
+  "outcome": "Around 70 projects delivered across three years. The flagship was the transition of around 150 satellite sites from failing, non-robust analogue services onto resilient leased-line connectivity - structurally the same programme as the 800-site analogue switch-off seven years later, and the start of a decade-long specialism in voice and network infrastructure.",
+  "impact": {
+    "whyItMattered": "Retiring failing analogue infrastructure across a multi-site government estate and replacing it with resilient modern service is the same problem, at a different scale, as the work that followed. Two instances of the same specialism, seven years apart, is domain depth rather than coincidence.",
+    "publicValue": [
+      "Around 150 government satellite sites moved off failing analogue services onto resilient connectivity",
+      "Continuity of network services supporting public-facing government operations",
+      "Advisory support to the client on work the supplier had no commercial interest in"
+    ],
+    "organisationalValue": [
+      "Around six concurrent projects held at any one time, roughly 24 a year",
+      "Delivery across a value range from roughly £1,500 to around £12M annualised",
+      "Client trust built through consultative work carrying no revenue to the supplier",
+      "Progression from single-site connectivity to multi-site infrastructure programmes"
+    ],
+    "stakeholders": [
+      "DWP",
+      "BT internal delivery teams",
+      "Technical specialists",
+      "Client service owners",
+      "Suppliers"
+    ]
+  },
+  "lessons": "Advising a client on work you will not be paid for is the cheapest trust you will ever buy, and it changes the conversations available to you on the work you are paid for.",
+  "domains": [
+    "telecoms",
+    "network-infrastructure",
+    "ip-comms",
+    "government",
+    "public-sector",
+    "infrastructure-modernisation",
+    "project-management",
+    "vendor-relations"
+  ],
+  "skills": [
+    "project-management",
+    "stakeholder-management",
+    "requirements-analysis",
+    "technical-coordination",
+    "vendor-management",
+    "risk-management",
+    "delivery-leadership",
+    "project-reporting"
+  ],
+  "technologies": [
+    "leased-lines",
+    "voip",
+    "sip",
+    "network-monitoring"
+  ],
+  "tools": [
+    "ms-project",
+    "excel",
+    "sharepoint",
+    "visio"
+  ],
+  "thinking": [
+    "defining-done",
+    "infrastructure-modernisation",
+    "systems-thinking",
+    "operational-resilience",
+    "technical-leadership"
+  ],
+  "artifacts": [
+    "delivery-plan",
+    "implementation-plan",
+    "stakeholder-reporting",
+    "risk-register"
+  ],
+  "qualifications": [
+    "prince2-practitioner",
+    "prince2-foundation",
+    "apm-pmq",
+    "apm-pfq"
+  ],
+  "relatedProjects": [
+    "gov-network-security-ddos",
+    "bt-retail-delivery",
+    "aso-telecoms"
+  ]
+}

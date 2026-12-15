@@ -1,0 +1,90 @@
+{
+  "id": "network-readiness",
+  "title": "Endpoint Authentication & Network Readiness",
+  "slug": "network-readiness",
+  "parentProject": "aso-telecoms",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "from": "2024-02-01",
+  "employer": {
+    "id": "the-salvation-army-uk-ireland",
+    "relationship": "ftc employee",
+    "roleTitle": "Senior Technical Project Manager"
+  },
+  "summary": "A port-level authentication constraint stalled device rollout for eight months. The episode produced a recorded architecture decision, a whole-life cost argument that was later vindicated by around 400 hours of manual staging, and a permanent change to how hardware commitments are sequenced against network validation.",
+  "context": "Desk phones would not join the network. Network equipment permitted only one device to authenticate per port, so a daisy-chained phone and PC could not both get on - and daisy chain was necessary, given one network drop per desk. There was no certificate infrastructure to build on, and the network, while owned internally, was lightly resourced with much of the maintenance handled by an external partner.",
+  "challenge": "Multi-domain authentication and authenticating VLANs were the correct fixes and were recommended. Both were declined on the grounds that they required a network infrastructure overhaul that was not planned. The first attempt that was approved, MAC-based authentication, took around three months to arrive and then failed on deployment: it settles which credential a device presents, but not how many devices a port will admit, which was the binding constraint all along.",
+  "approach": "Kept pressure on the owning team throughout despite the issue sitting outside this remit, sought repeated confirmation of actions and escalations, and made this role directly available to help, including technical sessions with the external maintainer running up to three hours. Argued formally and repeatedly against pursuing a workaround on whole-life cost grounds. The window itself was used rather than waited through: the standardised system build, preparatory work and documentation were all pulled forward because none of them were downstream of the blocker.",
+  "role": [
+    "Senior Technical Project Manager",
+    "Technical Coordinator",
+    "Delivery Lead"
+  ],
+  "outcome": "Delivery shipped on a shared-credential workaround, with the operational and security consequences documented as risks rather than quietly absorbed. The workaround has since consumed roughly 400 hours of manual staging across around 1,200 desk phones, which is the measure of what the original recommendation was worth. The failure surfaced inside a 40-site proof of concept rather than across 800 live sites, and governance accepted a re-baseline on the basis that the cause sat beyond the project's remit.",
+  "impact": {
+    "whyItMattered": "The process gap is the transferable lesson, and it belongs to delivery rather than to anyone else: device selection was committed before the network's authentication posture had been validated. That validation now happens before any hardware commitment.",
+    "publicValue": [
+      "No half-working configuration pushed to resident-facing services in order to show progress",
+      "Failure contained to a controlled 40-site pilot rather than a live estate of 800"
+    ],
+    "organisationalValue": [
+      "Architecture recommendation and the whole-life cost position recorded at the time",
+      "Around 400 hours of manual staging quantified as the cost of the workaround",
+      "Shared-credential operational and security exposure documented rather than absorbed",
+      "Eight-month window used for off-critical-path delivery rather than left idle",
+      "Hardware commitment now sequenced after network validation"
+    ],
+    "stakeholders": [
+      "Programme Board",
+      "Network and infrastructure teams",
+      "External network maintainer",
+      "Operational teams"
+    ]
+  },
+  "lessons": "A partial fix that addresses the wrong layer fails for exactly the reason the full fix existed. The more useful lesson is about sequencing: validating the network's authentication posture costs very little before a hardware commitment and a great deal afterwards.",
+  "domains": [
+    "network-infrastructure",
+    "network-security",
+    "telecoms",
+    "ip-comms",
+    "infrastructure-modernisation",
+    "project-management"
+  ],
+  "skills": [
+    "technical-coordination",
+    "risk-management",
+    "technical-leadership",
+    "stakeholder-management",
+    "governance",
+    "cost-modelling"
+  ],
+  "technologies": [
+    "8021x",
+    "voip",
+    "sip",
+    "network-monitoring"
+  ],
+  "tools": [
+    "ms-project",
+    "excel",
+    "sharepoint"
+  ],
+  "thinking": [
+    "total-cost-of-ownership",
+    "influence-without-authority",
+    "evidence-based-engineering",
+    "risk-based-delivery",
+    "technical-leadership"
+  ],
+  "artifacts": [
+    "architecture-decision-record",
+    "risk-register",
+    "poc-findings"
+  ],
+  "relatedProjects": [
+    "aso-devices",
+    "aso-telecoms",
+    "legacy-pstn"
+  ]
+}

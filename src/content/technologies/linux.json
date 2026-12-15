@@ -1,0 +1,6 @@
+{
+  "id": "linux",
+  "name": "Linux",
+  "summary": "Debian and Ubuntu server administration across self-hosted infrastructure.",
+  "slug": "linux"
+}

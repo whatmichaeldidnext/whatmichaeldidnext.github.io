@@ -11,20 +11,11 @@ visibility: public
 category:
   - learning
   - opinion
-relatedProjects:
-  - gamedev
-relatedDomains:
-  - storytelling
-  - game-design
 relatedSkills:
   - system-design
   - user-experience-design
-relatedTechnologies:
-  - c#
-  - lua
 relatedTools:
   - visio
-  - obsidian-md
 tags:
   - game development
   - writing

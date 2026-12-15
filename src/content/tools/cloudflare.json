@@ -1,0 +1,6 @@
+{
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "summary": "DNS and edge services for domain and site delivery.",
+  "slug": "cloudflare"
+}

@@ -1,48 +1,42 @@
 {
   "id": "gov-network-security-ddos",
-  "title": "Government Network Security & DDoS Resilience Programme",
+  "title": "Government Network Resilience Response",
   "slug": "gov-network-security-ddos",
   "compStatus": "Completed",
-  "summary": "Managed a high-priority consultancy project to support a government body affected by DDoS disruption, coordinating the implementation of new network security hardware and software to strengthen resilience, improve protection and support continuity of public services.",
-  "context": "A government body required urgent improvement to its network security posture following DDoS-related disruption. The project involved implementing new security assets within a sensitive public-sector environment where service availability, governance, supplier coordination and risk management were critical.",
-  "challenge": "Deliver security improvements at pace while maintaining operational stability, coordinating multiple technical and supplier teams, managing public-sector governance requirements and ensuring the organisation could better withstand future network-based attacks.",
-  "approach": "Led project planning, stakeholder coordination, supplier management and delivery governance across the implementation lifecycle. Worked with technical specialists to coordinate deployment of network security hardware and software, manage dependencies, track risks and ensure business stakeholders remained informed throughout a high-priority security response.",
+  "summary": "Second project manager on an emergency response for a central government department whose wide-area network had been disrupted, delivering a fix that prevented recurrence rather than merely restoring service, inside around three weeks.",
+  "context": "A central government department suffered a significant network outage. BT was asked to resolve it regardless of impact, and a response was mobilised at pace. A more senior project manager led; this was the second PM on the response.",
+  "challenge": "Restore and harden a government wide-area network at emergency pace, across internal technical teams, suppliers and client stakeholders, without the paperwork cycle that normally governs change of that size becoming the thing that delays it.",
+  "approach": "Works were agreed in principle with the client and with internal parties, including technical resources, and then mobilised immediately, with paperwork and signatures following behind. That is a deliberate inversion of the normal sequence, and the part that separates risk-managed urgency from recklessness is that it was agreed with everybody first rather than assumed. Coordination ran across technical specialists, suppliers and client stakeholders throughout.",
   "role": [
-    "Project Manager",
-    "Consultancy Project Manager",
+    "Project Manager (secondary)",
     "Stakeholder Manager",
     "Vendor Manager",
-    "Delivery Lead"
+    "Technical Coordinator"
   ],
-  "outcome": "Supported the successful implementation of improved network security capability, helping the government body strengthen resilience against DDoS threats, improve operational confidence and reduce exposure to future service disruption.",
+  "outcome": "The programme was streamlined to complete in around three weeks, with a remediation that prevented recurrence rather than simply restoring the previous state.",
   "impact": {
-    "whyItMattered": "The project supported the resilience of public-sector digital services following a disruptive cyber event, helping protect availability, continuity and trust in essential government operations.",
+    "whyItMattered": "Emergency response for a government client is where delivery process either earns its place or gets in the way. Agreeing works in principle with every party and letting the paperwork follow kept the response fast without making it unilateral.",
     "publicValue": [
-      "Supported continuity of public-facing digital services",
-      "Reduced risk of disruption from future DDoS activity",
-      "Improved resilience of government network infrastructure",
-      "Helped maintain trust in critical public-sector services"
+      "Restored continuity of a central government department's network services",
+      "Remediation designed to prevent recurrence rather than restore the prior state",
+      "Reduced exposure to future network disruption"
     ],
     "organisationalValue": [
-      "Strengthened network security posture",
-      "Improved resilience against denial-of-service threats",
-      "Enhanced operational confidence following a cyber disruption",
-      "Supported structured governance during a high-priority security response",
-      "Improved coordination between internal teams, suppliers and technical specialists"
+      "Response compressed to around three weeks under emergency conditions",
+      "Change agreed in principle across client, internal and supplier parties before mobilisation",
+      "Coordination held across technical specialists and suppliers at pace"
     ],
     "stakeholders": [
-      "Government body",
+      "Central government client",
       "ICT leadership",
-      "Network security teams",
+      "Network and security teams",
       "Infrastructure engineers",
-      "External suppliers",
-      "Service owners",
-      "Public service users"
+      "External suppliers"
     ]
   },
-  "lessons": "High-priority security projects require disciplined delivery under pressure. Successful outcomes depend on clear governance, rapid coordination, trusted technical expertise and an understanding that cyber resilience is ultimately about protecting service continuity, not simply deploying security tools.",
+  "lessons": "Under emergency conditions the sequence of agreement and paperwork can be inverted safely, but only if the agreement half genuinely happens. Mobilising first and informing afterwards is a different thing entirely, and it is the version that ends badly.",
   "status": "completed",
-  "featured": true,
+  "featured": false,
   "from": "2021-03-15",
   "to": "2021-05-10",
   "employer": {
@@ -110,8 +104,6 @@
     "prince2-foundation"
   ],
   "relatedProjects": [
-    "msc-data-exposure",
-    "home-lab",
-    "pmo-framework"
+    "dwp-infrastructure-delivery"
   ]
 }

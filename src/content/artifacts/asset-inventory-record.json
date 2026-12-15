@@ -1,0 +1,9 @@
+{
+  "id": "asset-inventory-record",
+  "name": "Live Estate Asset Record",
+  "type": "dataset",
+  "summary": "Authoritative record of live communications estate, used by infrastructure, operations and security where vendor tooling cannot identify specifics.",
+  "status": "completed",
+  "visibility": "private",
+  "url": ""
+}

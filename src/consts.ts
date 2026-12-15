@@ -3,4 +3,4 @@
 
 export const SITE_TITLE = 'What Michael Did Next';
 export const SITE_DESCRIPTION =
-	'An explorable professional profile — the projects, skills, domains and evidence behind Michael Charles\' work in technical delivery.';
+	'Michael Charles — Senior Technical Project Manager. An explorable record of the projects, domains, skills and evidence behind a decade of technical delivery across telecoms, government and the third sector.';

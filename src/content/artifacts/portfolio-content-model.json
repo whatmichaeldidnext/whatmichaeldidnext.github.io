@@ -1,0 +1,9 @@
+{
+  "id": "portfolio-content-model",
+  "name": "Portfolio Content Model",
+  "type": "design",
+  "summary": "JSON collection schemas defining projects, domains, skills, technologies, tools, thinking, artifacts and qualifications, and the relationships between them.",
+  "status": "completed",
+  "visibility": "public",
+  "url": "https://github.com/whatmichaeldidnext/whatmichaeldidnext.github.io"
+}

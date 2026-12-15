@@ -1,0 +1,74 @@
+{
+  "id": "home-lab",
+  "title": "Home Lab",
+  "slug": "home-lab",
+  "compStatus": "In Progress",
+  "status": "active",
+  "featured": false,
+  "from": "2021-01-01",
+  "employer": {
+    "id": "personal",
+    "relationship": "Personal project",
+    "roleTitle": "Everything"
+  },
+  "summary": "A four-node Proxmox cluster running Debian and Ubuntu servers, Docker containers, Pi-hole DNS filtering and firewall, and Prometheus monitoring. It exists to keep hands on the technology rather than only managing people who are.",
+  "context": "Previously AWS-hosted, running game servers, until the free tier proved insufficient for the purpose and everything moved on-prem. That was a build-versus-buy decision with a reason attached, at hobbyist scale.",
+  "challenge": "Run clustered virtualisation properly - quorum, replication, migration and failover are materially different problems from running a single hypervisor - and work out container permissions by hand: giving containers the right access to shared resources while maintaining the right separations.",
+  "approach": "Learning by breaking things repeatedly, which is a more honest answer to how you stay technically current than reading about it. Services are built, instrumented and then fixed when they fall over.",
+  "role": [
+    "Everything"
+  ],
+  "outcome": "Running services include a recipe and larder server with a companion shopping app, a web scraper that pushes mobile notifications on trigger, a photo archive and a Prometheus-instrumented game server. One local AI build was abandoned when the hardware could not support it.",
+  "impact": {
+    "whyItMattered": "Container permissions and isolation worked out by hand is least-privilege and segmentation reasoning, and it is the same problem as the Copilot permission-inheritance exposure pre-empted at work. The lab is not adjacent to the security thread running through the professional work - it is where the instinct was trained.",
+    "publicValue": [],
+    "organisationalValue": [
+      "Hands-on familiarity with clustering, containerisation and observability",
+      "Least-privilege and segmentation reasoning learned by configuration rather than by reading",
+      "A build-versus-buy decision made on evidence, at small scale"
+    ],
+    "stakeholders": [
+      "One household"
+    ]
+  },
+  "lessons": "Four nodes of client PCs is a lab, not experience at scale, and it should not pretend otherwise. What it does buy is understanding what engineers are actually telling you, which turns out to be most of the job.",
+  "domains": [
+    "virtualisation",
+    "network-infrastructure",
+    "cybersecurity",
+    "software-dev",
+    "computer-science"
+  ],
+  "skills": [
+    "system-design",
+    "technical-leadership",
+    "automation-scripting"
+  ],
+  "technologies": [
+    "proxmox",
+    "docker",
+    "linux",
+    "containers",
+    "prometheus",
+    "python"
+  ],
+  "tools": [
+    "proxmox",
+    "docker",
+    "prometheus",
+    "git"
+  ],
+  "thinking": [
+    "systems-thinking",
+    "security-by-design",
+    "continuous-improvement",
+    "human-centred-security"
+  ],
+  "artifacts": [
+    "home-lab-build"
+  ],
+  "relatedProjects": [
+    "msc-data-exposure",
+    "online-portfolio"
+  ]
+}

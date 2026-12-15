@@ -1,0 +1,9 @@
+{
+  "id": "poc-findings",
+  "name": "Proof of Concept Findings Report",
+  "type": "document",
+  "summary": "Findings from a 40-site cross-section pilot covering device architecture options, authentication behaviour and user experience scoring.",
+  "status": "completed",
+  "visibility": "private",
+  "url": ""
+}

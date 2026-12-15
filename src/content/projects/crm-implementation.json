@@ -1,44 +1,46 @@
 {
   "id": "crm-implementation",
-  "title": "CRM Implementation",
+  "title": "Local Authority Data Platform & Resident Services",
   "slug": "crm-implementation",
   "compStatus": "Completed",
-  "summary": "Managed the implementation of a new Customer Relationship Management platform, coordinating business stakeholders, technical teams and suppliers to replace legacy systems and processes within a unified solution.",
-  "context": "The organisation required a modern CRM platform capable of improving customer engagement, consolidating their fragmented processes and providing improved reporting functions across operational teams and the public.",
-  "challenge": "Deliver a CRM implementation balancing technical delivery with organisational and strategic change, ensuring business requirements were captured, data migration risks were managed and users were successfully transitioned onto the new platform.",
-  "approach": "Led project planning, requirements gathering, stakeholder engagement and supplier coordination throughout the project lifecycle. Ultimately shifted a failing inherited projects, into MVP focused delivery sprints by facilitating workshops, managing project governance, coordinating TDD while supported business readiness activities prior to deployment.",
+  "summary": "Inherited a £4M, five-year transformation programme in its third year and restructured it into iterative delivery - consolidating a legacy estate of duplicated third-party systems into a single data warehouse, and delivering digital access to statutory and high-volume resident services across one of the most deprived boroughs in England.",
+  "context": "The programme was known internally as the CRM programme. It was not one. It built a data warehouse, from which input forms, public and internal dashboards and internal tooling could draw, consolidating a legacy estate of mostly third-party tools used across the authority at cross purposes, with duplicated or shared functionality. Booking systems, finance systems, tracking systems: rebranded versions of the same function, retained because they were what had always been used. It was inherited in year three of a five-year roadmap that had not been meaningfully updated in three and a half years.",
+  "challenge": "The root cause was not execution. Deliverables had never materialised in a form stakeholders would sign off, and in a chain of dependent projects slippage on the first was felt all the way through to the last. The failure mode was acceptance criteria, not delivery capability. The sponsor was a director with a seat at the table in the mayoral office of a borough with a directly elected mayor, which meant telling a politically exposed stakeholder that the roadmap being reported against was no longer accurate.",
+  "approach": "Diagnosed acceptance criteria as the root cause and restructured delivery into iterative cycles, which attack precisely that: smaller deliverables can actually be signed off, and signing them off breaks the cascade. Rather than asking the sponsor to abandon a roadmap she needed politically, proposed keeping it, subject to immediate review and update, while treating every deliverable within it as iterative. The case was made by experiment rather than argument: one deliverable was run iteratively alongside a conventional twin, and the comparison persuaded both the sponsor and project governance. Development was brought in-house from external consultancy, and the team was given room to build a robust ETL process rather than pushing migrations through by hand to show visible progress.",
   "role": [
     "Project Manager",
     "Business Analyst",
     "Stakeholder Manager",
     "Vendor Manager",
-    "Scrum Leader"
+    "Delivery Lead"
   ],
-  "outcome": "Successfully delivered multiple workstreams contributing into the wider CRM implementation, providing a modern customer management platform with improved business processes, reporting capability and user adoption.",
+  "outcome": "Delivered digital access to statutory and high-volume resident services: primary school place booking, waste collection, council front-desk services, enquiries forms and room booking. Restructuring delivery into iterative cycles and bringing development in-house was assessed by portfolio leadership as £1.5M of savings and avoided spend across the programme. Front-desk digital delivery was sequenced to a corporate property relocation, so front-line staff had a channel to direct residents to at the moment the physical service changed.",
   "impact": {
-    "whyItMattered": "The project supported the modernisation of local government services by reducing reliance on ageing systems and enabling more consistent, maintainable service processes.",
+    "whyItMattered": "Primary school place booking is statutory, bound to national offer day and legally consequential if it fails. Waste collection is the highest-volume resident contact a council has. Front-desk services are face-to-face provision in a borough with among the highest child poverty rates in the country. Consolidating the systems behind them into one governed data platform made those services cheaper to run and easier to change.",
     "publicValue": [
-      "Improved continuity and sustainability of public-facing services",
-      "Reduced operational risk associated with legacy systems",
-      "Supported more consistent handling of citizen and service-user information",
-      "Improved staff access to consolidated service processes and records"
+      "Digital access to statutory school place booking, bound to national offer day",
+      "Online waste collection services, the highest-volume resident contact a council handles",
+      "Council front-desk and enquiries services delivered digitally alongside a physical relocation",
+      "Reduced duplication across the systems residents and staff had to navigate"
     ],
     "organisationalValue": [
-      "Reduced duplication across legacy systems",
-      "Simplified support and maintenance responsibilities",
-      "Improved governance around system ownership and change control",
-      "Created a stronger foundation for future reporting and service improvement"
+      "Consolidated duplicated third-party systems into a single data warehouse",
+      "£1.5M of savings and avoided spend assessed by portfolio leadership across the programme",
+      "Development insourced to existing IT and development teams, reducing consultancy fees",
+      "Per-sprint regression testing of ETL models against fresh extracts, so data quality was verified rather than assumed",
+      "Delivery restructured so deliverables could be accepted, breaking a three-year dependency cascade"
     ],
     "stakeholders": [
+      "Residents and service users",
       "Operational service teams",
       "ICT",
       "Information governance",
-      "Service managers",
-      "Suppliers",
-      "Citizens and service users"
+      "Programme and portfolio leadership",
+      "Elected members",
+      "Suppliers"
     ]
   },
-  "lessons": "CRM projects are primarily organisational change initiatives rather than software deployments. Early stakeholder engagement, clear business ownership and structured change management were critical to successful adoption.",
+  "lessons": "A programme that cannot get anything signed off does not have a delivery problem, it has an acceptance problem, and iterating is the fix rather than the fashion. The second lesson is about political cover: a sponsor reporting against a roadmap they need is not being obstructive, and preserving the artefact while changing what happened underneath it produced a better outcome than asking them to give it up would have.",
   "status": "completed",
   "featured": true,
   "from": "2021-05-10",
@@ -46,11 +48,10 @@
   "employer": {
     "id": "LBTH",
     "relationship": "employee",
-    "roleTitle": "Digital & Transformation Project Manager"
+    "roleTitle": "Digital & Transformation Project Manager (maternity cover)"
   },
   "domains": [
     "project-management",
-    "crm",
     "business-analysis",
     "digital-transformation",
     "change-management",
@@ -59,11 +60,13 @@
     "software-dev",
     "agile",
     "web-2.0",
-    "vendor-relations"
+    "vendor-relations",
+    "data-architecture",
+    "public-sector",
+    "government"
   ],
   "skills": [
     "project-management",
-    "test-driven-development",
     "agile-ceremonies",
     "stakeholder-management",
     "requirements-analysis",
@@ -73,15 +76,14 @@
     "change-management",
     "testing-coordination",
     "web-ui",
-    "web-ux"
+    "web-ux",
+    "data-migration"
   ],
   "technologies": [
-    "dynamics-365",
-    "powershell",
     "sql-database",
     "condecco",
     "python",
-    "granicus"
+    "powershell"
   ],
   "tools": [
     "ms-project",

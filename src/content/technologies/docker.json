@@ -1,0 +1,6 @@
+{
+  "id": "docker",
+  "name": "Docker",
+  "summary": "Container runtime used to isolate and run services with controlled access to shared resources.",
+  "slug": "docker"
+}

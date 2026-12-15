@@ -35,14 +35,37 @@ Build for production:
 npm run build
 ```
 
+## Content model
+
+Content lives as per-record JSON under `src/content/`, one file per record, in nine collections:
+`projects`, `organisations`, `domains`, `skills`, `technologies`, `tools`, `thinking`, `artifacts`
+and `qualifications`. Records cross-reference each other by `id`, and those references are what the
+experience graph is built from.
+
+Every collection must be registered in `src/content.config.ts`. An unregistered collection fails
+silently — `getCollection` returns an empty array, the records never reach the graph, and the build
+still succeeds.
+
+Validate every reference before committing:
+
+```bash
+node scripts/validate-content.mjs
+```
+
+It reads the collection directories directly and exits non-zero on a dangling reference, a duplicate
+`id` or malformed JSON.
+
+## Deployment
+
+Built and deployed to GitHub Pages by `.github/workflows/deploy.yml` on push to `main`. The custom
+domain is `whatmichaeldidnext.co.uk`; DNS is managed in Cloudflare and the Pages custom domain is set
+in repository settings. Because deployment runs from a workflow rather than a branch, the repository
+settings field governs the domain — `public/CNAME` is kept in version control alongside it.
+
 ## Project Status
 
-🚧 Active development
+Live. Current focus:
 
-Current focus:
-
-* Interactive knowledge graph
-* Dynamic project, domain and skill pages
-* UX refinement
-* Content population
-* Visual identity
+* Clearing the remaining items in the fix inventory
+* Open Graph image and touch icon
+* Graph readability at default zoom

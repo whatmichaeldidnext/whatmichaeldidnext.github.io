@@ -42,7 +42,7 @@
   },
   "lessons": "Successful analytics programmes begin with trusted information architecture rather than visualisation. Establishing robust data models, transparent transformation logic and governed review processes created significantly greater long-term value than dashboards alone.",
   "status": "completed",
-  "featured": true,
+  "featured": false,
   "from": "2023-12-01",
   "to": "2024-09-28",
   "employer": {

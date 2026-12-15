@@ -4,13 +4,11 @@
   "summary": "Undergraduate degree focused on critical analysis, research, communication and academic writing, graduating with Upper Second-Class Honours (2:1).",
   "awardingBody": "Goldsmiths College, University of London",
   "level": "Bachelors Degree",
-  "awarded": "2:1",
-  "expires": "2026-06-28",
+  "awarded": "Upper Second-Class Honours (2:1)",
   "current": true,
   "featured": false,
   "visibility": "public",
   "relatedDomains": [
-    "academic-writing",
-    "reporting"
+    "research"
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "id": "proxmox",
+  "name": "Proxmox VE",
+  "summary": "Open-source virtualisation platform used for clustered hypervisor hosting.",
+  "slug": "proxmox"
+}

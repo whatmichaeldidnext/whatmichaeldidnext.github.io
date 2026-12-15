@@ -1,0 +1,9 @@
+{
+  "id": "service-taxonomy",
+  "name": "Service Pattern Taxonomy",
+  "type": "document",
+  "summary": "Grouping of all organisational functions into eight service patterns, each with its own call routing, business hours and configuration.",
+  "status": "completed",
+  "visibility": "private",
+  "url": ""
+}

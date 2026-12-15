@@ -1,0 +1,9 @@
+{
+  "id": "requirements-catalogue",
+  "name": "Requirements Catalogue",
+  "type": "document",
+  "summary": "Elicited and translated requirements passed to development teams working outside the client environment.",
+  "status": "completed",
+  "visibility": "private",
+  "url": ""
+}

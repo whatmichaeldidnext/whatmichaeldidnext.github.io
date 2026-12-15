@@ -1,0 +1,17 @@
+{
+  "id": "commercial-management",
+  "name": "Commercial Management",
+  "slug": "commercial-management",
+  "description": "Business cases, cost modelling, supplier negotiation and procurement judgement across technology delivery.",
+  "discipline": "business",
+  "category": [
+    "methodology"
+  ],
+  "featured": false,
+  "visibility": "public",
+  "relatedDomains": [
+    "vendor-relations",
+    "programme-management",
+    "consultancy"
+  ]
+}

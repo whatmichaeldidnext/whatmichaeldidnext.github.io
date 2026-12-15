@@ -1,76 +1,117 @@
-import fs from "fs";
+import fs from "node:fs";
+import path from "node:path";
 
-const contentPath = "./src/content";
+/**
+ * Validates every reference between content records.
+ *
+ * Reads the per-collection directories under src/content, which are what Astro
+ * actually builds from. (It previously read aggregate src/content/*.json index
+ * files, which were migration leftovers and had drifted months out of date, so
+ * the check was passing against content the site never rendered.)
+ */
 
-const files = [
-    "projects.json",
-    "domains.json",
-    "skills.json",
-    "technologies.json",
-    "tools.json",
-    "thinking.json",
-    "qualifications.json",
-    "artifacts.json",
+const CONTENT = "src/content";
+const COLLECTIONS = [
+    "projects",
+    "domains",
+    "skills",
+    "technologies",
+    "tools",
+    "thinking",
+    "artifacts",
+    "qualifications",
+    "organisations",
 ];
 
-let hasErrors = false;
-
-const ids = {};
-
-for (const file of files) {
-    let data;
-
-    try {
-        data = JSON.parse(fs.readFileSync(`${contentPath}/${file}`, "utf8"));
-    } catch (error) {
-        console.error(`❌ Invalid JSON in ${file}`);
-        console.error(error.message);
-        process.exit(1);
-    }
-    ids[file] = new Set();
-
-    for (const item of data) {
-        if (ids[file].has(item.id)) {
-            console.error(`❌ Duplicate ID '${item.id}' in ${file}`);
-            hasErrors = true;
-        }
-
-        ids[file].add(item.id);
-    }
-
-    console.log(`✓ ${file}: ${data.length} records`);
-}
-
-const projects = JSON.parse(
-    fs.readFileSync(`${contentPath}/projects.json`, "utf8")
-);
-
-const checkReferences = (project, field, targetFile) => {
-    if (!project[field]) return;
-
-    for (const id of project[field]) {
-        if (!ids[targetFile].has(id)) {
-            console.error(
-                `❌ Project '${project.id}' references missing ${field}: '${id}'`
-            );
-            hasErrors = true;
-        }
-    }
+/** Reference field on a record -> collection it must resolve into. */
+const FIELD_TO_COLLECTION = {
+    domains: "domains",
+    skills: "skills",
+    technologies: "technologies",
+    tools: "tools",
+    thinking: "thinking",
+    artifacts: "artifacts",
+    qualifications: "qualifications",
+    relatedProjects: "projects",
+    dependsOn: "projects",
+    relatedDomains: "domains",
+    relatedSkills: "skills",
+    relatedTechnologies: "technologies",
+    relatedTools: "tools",
 };
 
-for (const project of projects) {
-    checkReferences(project, "domains", "domains.json");
-    checkReferences(project, "skills", "skills.json");
-    checkReferences(project, "technologies", "technologies.json");
-    checkReferences(project, "tools", "tools.json");
-    checkReferences(project, "thinking", "thinking.json");
-    checkReferences(project, "qualifications", "qualifications.json");
-    checkReferences(project, "artifacts", "artifacts.json");
+const errors = [];
+
+function readCollection(name) {
+    const dir = path.join(CONTENT, name);
+    if (!fs.existsSync(dir)) {
+        errors.push(`Missing collection directory: ${dir}`);
+        return [];
+    }
+    return fs
+        .readdirSync(dir)
+        .filter((f) => f.endsWith(".json"))
+        .map((f) => {
+            const file = path.join(dir, f);
+            try {
+                return { file, data: JSON.parse(fs.readFileSync(file, "utf8")) };
+            } catch (err) {
+                errors.push(`${file}: invalid JSON — ${err.message}`);
+                return null;
+            }
+        })
+        .filter(Boolean);
 }
 
-if (hasErrors) {
-    console.error("\nValidation failed.");
+const records = {};
+const ids = {};
+
+for (const name of COLLECTIONS) {
+    records[name] = readCollection(name);
+    ids[name] = new Set();
+    for (const { file, data } of records[name]) {
+        if (!data.id) {
+            errors.push(`${file}: record has no id`);
+            continue;
+        }
+        if (ids[name].has(data.id)) {
+            errors.push(`${file}: duplicate id "${data.id}" in ${name}`);
+        }
+        ids[name].add(data.id);
+    }
+}
+
+for (const name of COLLECTIONS) {
+    for (const { file, data } of records[name]) {
+        for (const [field, target] of Object.entries(FIELD_TO_COLLECTION)) {
+            const refs = data[field];
+            if (!Array.isArray(refs)) continue;
+            for (const ref of refs) {
+                if (!ids[target].has(ref)) {
+                    errors.push(`${file}: ${field} -> ${target}/${ref} does not exist`);
+                }
+            }
+        }
+
+        if (name !== "projects") continue;
+
+        const employerId = data.employer?.id;
+        if (employerId && !ids.organisations.has(employerId)) {
+            errors.push(`${file}: employer -> organisations/${employerId} does not exist`);
+        }
+        if (data.parentProject && !ids.projects.has(data.parentProject)) {
+            errors.push(`${file}: parentProject -> projects/${data.parentProject} does not exist`);
+        }
+    }
+}
+
+const counts = COLLECTIONS.map((c) => `${c} ${ids[c].size}`).join(", ");
+console.log(`Content: ${counts}`);
+
+if (errors.length) {
+    console.error(`\n${errors.length} content error(s):`);
+    for (const e of errors) console.error(`  - ${e}`);
     process.exit(1);
 }
 
-console.log("\n✓ Content validation passed.");
+console.log("All content references resolve.");

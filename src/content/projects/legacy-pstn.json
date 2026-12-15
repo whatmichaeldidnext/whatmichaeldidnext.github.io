@@ -1,0 +1,99 @@
+{
+  "id": "legacy-pstn",
+  "title": "Legacy Line Exit Under Supplier Ultimatum",
+  "slug": "legacy-pstn",
+  "parentProject": "aso-telecoms",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": true,
+  "from": "2024-06-01",
+  "employer": {
+    "id": "the-salvation-army-uk-ireland",
+    "relationship": "ftc employee",
+    "roleTitle": "Senior Technical Project Manager"
+  },
+  "summary": "When the incumbent provider moved to double per-line pricing on around 1,000 PSTN and ISDN lines, backed by the threat of terminating the whole comms estate, recommended immediate migration rather than signature - and delivered all 1,000 lines inside five working days with no additional internal resource.",
+  "context": "The incumbent holding around 1,000 PSTN and ISDN lines moved to force new contractual terms, raising the per-line price from an average of £19 to £38 a month: roughly £228,000 a year of additional cost. The threat behind it was early termination across the entire comms estate they maintained, which would have taken telephony off around 800 sites.",
+  "challenge": "Three options, none comfortable: sign, lose telephony across the estate, or move around 1,000 lines faster than anyone had planned to. Moving meant compressing work an external partner had scheduled for a much later point, without mobilising additional internal resource, and without dropping service at sites running life-safety-adjacent lines.",
+  "approach": "Authored the move-versus-stay-versus-do-nothing rationale that underpinned the decision, and recommended immediate migration. Delivery was possible in the window only because the groundwork already existed: estate visibility built from scratch across seven providers with no maintained records, a repeatable per-site process, and a provider relationship that could absorb the compression. A porting runbook was agreed directly with the incoming provider with all required details supplied up front, end users were appraised of potential impact by mail merge, and a temporary call diversion facility was built on the new provider's SIP trunk functionality to hold service through the port window.",
+  "role": [
+    "Senior Technical Project Manager",
+    "Commercial Lead",
+    "Vendor Manager",
+    "Delivery Lead"
+  ],
+  "outcome": "All in-scope lines transitioned inside five working days. Five numbers did not move; those had already been identified as out of scope and were reprovisioned outside the project. Some temporary downtime occurred from factors outside both parties' control, escalated and managed with comms to affected sites. The decision to move sat above this role; the recommendation and the delivery did not.",
+  "impact": {
+    "whyItMattered": "A supplier with the estate over a barrel is a commercial problem that only becomes solvable if the delivery groundwork is already done. The five days were available because of eight months of unglamorous estate work beforehand, which is the actual achievement rather than the sprint.",
+    "publicValue": [
+      "Telephony maintained across around 800 sites, including homelessness and resident-facing services",
+      "Service continuity held through the port window by a temporary diversion facility",
+      "No critical-to-life service lost through the migration"
+    ],
+    "organisationalValue": [
+      "Around £228,000 a year of imposed cost increase avoided",
+      "Around 1,000 lines migrated in five working days with no additional internal resource",
+      "Move-versus-stay-versus-do-nothing rationale authored and recorded before the decision",
+      "Most lines already evergreen; no termination charges notified"
+    ],
+    "stakeholders": [
+      "Executive leadership",
+      "Programme Board",
+      "Operational teams",
+      "End users",
+      "Incoming SIP provider",
+      "Outgoing comms provider"
+    ]
+  },
+  "lessons": "Speed under commercial duress is bought in advance. The estate record, the per-site process and the provider relationship were all built before anyone knew they would be needed in a five-day window, and none of them could have been built inside it.",
+  "domains": [
+    "telecoms",
+    "ip-comms",
+    "commercial-management",
+    "vendor-relations",
+    "programme-management",
+    "infrastructure-modernisation",
+    "service-transition"
+  ],
+  "skills": [
+    "supplier-negotiation",
+    "cost-modelling",
+    "vendor-management",
+    "programme-management",
+    "risk-management",
+    "stakeholder-management",
+    "service-transition",
+    "communications-planning",
+    "delivery-leadership"
+  ],
+  "technologies": [
+    "sip",
+    "voip",
+    "microsoft-teams",
+    "teams-calling"
+  ],
+  "tools": [
+    "excel",
+    "sharepoint",
+    "power-bi"
+  ],
+  "thinking": [
+    "total-cost-of-ownership",
+    "operational-resilience",
+    "risk-based-delivery",
+    "evidence-based-engineering",
+    "crisis-delivery"
+  ],
+  "artifacts": [
+    "port-runbook",
+    "architecture-decision-record",
+    "risk-register",
+    "communications-plan"
+  ],
+  "relatedProjects": [
+    "aso-telecoms",
+    "aso-devices",
+    "ms-teams-calling",
+    "network-readiness"
+  ]
+}

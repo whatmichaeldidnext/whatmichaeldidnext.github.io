@@ -1,0 +1,6 @@
+{
+  "id": "pages-cms",
+  "name": "Pages CMS",
+  "summary": "Git-backed content management interface used to maintain structured site content.",
+  "slug": "pages-cms"
+}

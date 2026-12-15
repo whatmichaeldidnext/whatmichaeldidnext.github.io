@@ -1,0 +1,6 @@
+{
+  "id": "prometheus",
+  "name": "Prometheus",
+  "summary": "Monitoring and alerting toolkit used for self-hosted observability.",
+  "slug": "prometheus"
+}

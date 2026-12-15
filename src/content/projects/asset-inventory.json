@@ -1,0 +1,88 @@
+{
+  "id": "asset-inventory",
+  "title": "Live Estate Asset Record",
+  "slug": "asset-inventory",
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "from": "2024-03-01",
+  "employer": {
+    "id": "the-salvation-army-uk-ireland",
+    "relationship": "ftc employee",
+    "roleTitle": "Senior Technical Project Manager"
+  },
+  "summary": "Built the authoritative record of live communications estate that the organisation did not have, across seven providers with no maintained records. Infrastructure, operations and security still use it as the reference for live devices where vendor tooling cannot identify specifics, and it has shaped the requirements taken to a replacement platform now in procurement.",
+  "context": "Existing inventory records were severely lacking, and no organisation-level asset system existed to put things right in. A Voice and Collaboration team existed but records were not maintained to any usable standard, and many sites arranged their own services outside the view of IT.",
+  "challenge": "Produce a trustworthy picture of what the organisation actually had, in the absence of a platform to hold it, and without the authority to mandate a new system.",
+  "approach": "Built a working inventory in a silo rather than waiting for a platform decision, and used it as the known-asset position underpinning the switch-off programme. Once the owning party began engaging external suppliers about a replacement system, contributed heavily to those conversations, with the demonstrated record shaping the requirements taken to market.",
+  "role": [
+    "Senior Technical Project Manager",
+    "Data Analyst",
+    "Business Analyst"
+  ],
+  "outcome": "Three functions - infrastructure, operations and security - use the record today as their reference point for live devices, in the places where vendor management tooling does not identify specifics. The silo inventory work has gone on to shape the requirements of a procurement owned by someone else.",
+  "impact": {
+    "whyItMattered": "The strongest available form of evidence is not that something was delivered, but that other teams still depend on it afterwards. This is a record built outside any system of record that three functions now treat as the truth.",
+    "publicValue": [
+      "Accurate estate visibility underpinning continuity of communications services"
+    ],
+    "organisationalValue": [
+      "Authoritative live-device record where vendor tooling falls short",
+      "In use by infrastructure, operations and security after the project closed",
+      "Shaped the requirements taken to market for a replacement asset platform",
+      "Provided the known-asset baseline for an 800-site telecoms replacement"
+    ],
+    "stakeholders": [
+      "Infrastructure",
+      "Operations",
+      "Information security",
+      "Voice and Collaboration",
+      "Procurement"
+    ]
+  },
+  "lessons": "Building the record nobody owns is unglamorous and tends to outlast the project that needed it. It also buys standing in a procurement someone else is running, which is a better route to influence than asking for a seat at it.",
+  "domains": [
+    "data-analytics",
+    "data-architecture",
+    "telecoms",
+    "infrastructure-modernisation",
+    "vendor-relations"
+  ],
+  "skills": [
+    "data-modelling",
+    "data-analysis",
+    "data-cleansing",
+    "business-analysis",
+    "requirements-analysis",
+    "reporting",
+    "information-governance"
+  ],
+  "technologies": [
+    "power-bi",
+    "power-query",
+    "excel",
+    "intune"
+  ],
+  "tools": [
+    "power-bi",
+    "power-query",
+    "excel",
+    "intune"
+  ],
+  "thinking": [
+    "outlives-the-project",
+    "data-driven-decision-making",
+    "operational-assurance",
+    "systems-thinking"
+  ],
+  "artifacts": [
+    "asset-inventory-record",
+    "data-dictionary",
+    "data-quality-framework"
+  ],
+  "relatedProjects": [
+    "aso-datalake",
+    "aso-devices",
+    "aso-telecoms"
+  ]
+}

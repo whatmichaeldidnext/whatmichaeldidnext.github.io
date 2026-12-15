@@ -1,13 +1,12 @@
 {
   "id": "msc-computer-science",
-  "name": "Computer Science",
+  "name": "MSc Computer Science",
   "slug": "msc-comp-sci",
-  "summary": "Postgraduate study focusing on software engineering, computer science fundamentals, cybersecurity and modern software development practices.",
+  "summary": "Postgraduate study in software engineering, computer science fundamentals, cybersecurity and modern development practice, including a module on project management methodology in technology contexts. Completed October 2026.",
   "awardingBody": "Birkbeck College, University of London",
   "level": "Masters Degree (Sciences)",
-  "awarded": "Merit",
-  "expires": "2026-06-28",
-  "current": false,
+  "awarded": "Merit, October 2026",
+  "current": true,
   "featured": false,
   "visibility": "public",
   "relatedSkills": [

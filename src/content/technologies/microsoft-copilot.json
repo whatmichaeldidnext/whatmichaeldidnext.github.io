@@ -1,0 +1,6 @@
+{
+  "id": "microsoft-copilot",
+  "name": "Microsoft Copilot",
+  "summary": "Microsoft's generative AI assistant, deployed with scoped grounding data and agent configuration.",
+  "slug": "microsoft-copilot"
+}

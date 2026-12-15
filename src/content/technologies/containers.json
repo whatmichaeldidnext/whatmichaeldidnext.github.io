@@ -1,0 +1,6 @@
+{
+  "id": "containers",
+  "name": "Containerisation",
+  "summary": "Packaging services into isolated runtime environments with explicit resource and permission boundaries.",
+  "slug": "containers"
+}

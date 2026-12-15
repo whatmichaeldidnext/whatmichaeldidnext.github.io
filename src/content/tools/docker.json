@@ -1,0 +1,6 @@
+{
+  "id": "docker",
+  "name": "Docker",
+  "summary": "Container tooling for building, running and isolating self-hosted services.",
+  "slug": "docker"
+}

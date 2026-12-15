@@ -14,8 +14,7 @@ relatedDomains:
   - network-infrastructure
   - research
   - software-dev
-  - hypervisor
-  - virtual-machine
+  - virtualisation
 relatedSkills:
   - requirements-analysis
   - technical-documentation
@@ -28,9 +27,6 @@ relatedTechnologies:
   - network-monitoring
   - network-security-appliances
   - containers
-  - hypervisors
-  - vm
-  - vlan
 relatedTools:
   - docker
   - proxmox
