@@ -78,7 +78,8 @@
     "web-ui",
     "web-ux",
     "data-migration",
-    "business-case"
+    "business-case",
+    "demand-management"
   ],
   "technologies": [
     "sql-database",
@@ -100,7 +101,8 @@
     "technical-leadership",
     "service-design",
     "continuous-improvement",
-    "systems-thinking"
+    "systems-thinking",
+    "proving-before-committing"
   ],
   "artifacts": [],
   "qualifications": [

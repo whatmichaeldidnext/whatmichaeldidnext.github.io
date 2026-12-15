@@ -104,7 +104,9 @@
     "change-management",
     "continuous-improvement"
   ],
-  "artifacts": [],
+  "artifacts": [
+    "service-taxonomy"
+  ],
   "relatedProjects": [
     "aso-devices",
     "aso-telecoms",

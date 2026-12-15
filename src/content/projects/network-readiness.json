@@ -76,7 +76,8 @@
     "influence-without-authority",
     "evidence-based-engineering",
     "risk-based-delivery",
-    "technical-leadership"
+    "technical-leadership",
+    "proving-before-committing"
   ],
   "artifacts": [
     "architecture-decision-record",

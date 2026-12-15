@@ -83,7 +83,8 @@
     "microsoft-teams",
     "intune",
     "entra",
-    "powershell"
+    "powershell",
+    "dect"
   ],
   "tools": [
     "power-bi",
@@ -102,7 +103,8 @@
     "automation-first",
     "operational-excellence",
     "continuous-improvement",
-    "total-cost-of-ownership"
+    "total-cost-of-ownership",
+    "proving-before-committing"
   ],
   "artifacts": [],
   "relatedProjects": [

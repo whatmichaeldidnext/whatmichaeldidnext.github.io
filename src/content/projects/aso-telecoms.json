@@ -99,9 +99,12 @@
     "service-design",
     "data-driven-decision-making",
     "continuous-improvement",
-    "operational-resilience"
+    "operational-resilience",
+    "proving-before-committing"
   ],
-  "artifacts": [],
+  "artifacts": [
+    "service-taxonomy"
+  ],
   "relatedProjects": [
     "aso-datalake",
     "aso-devices",
