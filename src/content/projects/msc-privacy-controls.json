@@ -1,0 +1,80 @@
+{
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "parentProject": "msc-data-exposure",
+  "employer": {
+    "id": "personal",
+    "relationship": "Personal project",
+    "roleTitle": "Researcher & Developer"
+  },
+  "id": "msc-privacy-controls",
+  "slug": "msc-privacy-controls",
+  "from": "2025-10-01",
+  "to": "2026-09-01",
+  "title": "Privacy Controls & the Ethical Boundary",
+  "summary": "The constraints that define what the artefact deliberately will not do. A tool that investigates privacy exposure is one design decision away from being a tool that causes it, and the boundary is the research.",
+  "context": "Building something that aggregates public signals about a person creates an obvious dual-use problem. The capability that demonstrates exposure is the same capability that could be misused to enumerate it at scale.",
+  "challenge": "Keep the artefact inside the minimum capability the research needed, and make the restraint structural rather than advisory - so the boundary holds because of how the thing is built, not because of a warning in a README.",
+  "approach": "Analysis is restricted to a single submitted username and only interrogates publicly accessible resources. No authentication is performed and no private account data is touched. The artefact deliberately declines to enrich with names, email addresses or location. Rate limiting constrains repeated requests and reduces the scope for bulk enumeration. Where behaviour is ambiguous, the ambiguity is retained rather than resolved through further identification. Inferred presence is never presented as verified ownership, and an evidenced organisational relationship is never presented as proof that anyone's data passed between those organisations.",
+  "role": [
+    "Researcher",
+    "Solution Architect"
+  ],
+  "outcome": "The controls define the artefact's boundary rather than decorating it. Constrained output, preserved ambiguity and refusal to enrich are design decisions visible in the architecture, not policy statements attached to it.",
+  "impact": {
+    "whyItMattered": "More available information does not automatically justify collecting it, and greater technical certainty should not come at the expense of the privacy boundary the work exists to examine. Designing the restraint in is the only version that survives contact with a motivated user.",
+    "publicValue": [
+      "Demonstrates a privacy research tool built so it cannot easily become a surveillance one",
+      "No personal data collected or enriched at any point"
+    ],
+    "organisationalValue": [
+      "Misuse constraints implemented structurally rather than as guidance",
+      "Scope limited to a single username against public resources only",
+      "Rate limiting to reduce bulk enumeration potential"
+    ],
+    "stakeholders": [
+      "Academic supervisors",
+      "Privacy researchers",
+      "Members of the public"
+    ]
+  },
+  "lessons": "Deciding what a capable thing will refuse to do is harder, and more interesting, than extending what it can do. The constraints turned out to be the most defensible part of the work.",
+  "domains": [
+    "cybersecurity",
+    "data-security",
+    "research",
+    "osint",
+    "computer-science"
+  ],
+  "skills": [
+    "ethical-risk-analysis",
+    "system-design",
+    "research",
+    "information-governance",
+    "requirements-analysis"
+  ],
+  "technologies": [
+    "java",
+    "http"
+  ],
+  "tools": [
+    "intellij",
+    "git",
+    "github"
+  ],
+  "thinking": [
+    "privacy-by-design",
+    "ethical-software-engineering",
+    "responsible-ai",
+    "human-centred-security",
+    "security-by-design"
+  ],
+  "artifacts": [
+    "msc-dissertation"
+  ],
+  "relatedProjects": [
+    "msc-data-exposure",
+    "msc-inference-engine"
+  ]
+}

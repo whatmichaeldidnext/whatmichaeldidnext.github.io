@@ -1,0 +1,6 @@
+{
+  "id": "maven",
+  "name": "Maven",
+  "summary": "Build and dependency management, run through the Maven wrapper so the project needs no separate install.",
+  "slug": "maven"
+}

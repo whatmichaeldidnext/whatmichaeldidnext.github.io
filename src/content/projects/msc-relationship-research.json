@@ -1,0 +1,85 @@
+{
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "parentProject": "msc-data-exposure",
+  "employer": {
+    "id": "personal",
+    "relationship": "Personal project",
+    "roleTitle": "Researcher & Developer"
+  },
+  "id": "msc-relationship-research",
+  "slug": "msc-relationship-research",
+  "from": "2025-12-01",
+  "to": "2026-06-01",
+  "title": "Third-Party Relationship Research & Dataset",
+  "summary": "The evidence layer behind the graph: a curated, provenance-retaining dataset of which organisations sit behind the platforms people use. 20 first-party platforms, 163 third-party entities, 284 evidenced relationships and 363 evidence records across eight relationship categories.",
+  "context": "Knowing a username may exist somewhere says little about privacy exposure. What matters is the commercial and organisational machinery behind each platform - service provision, advertising, measurement, data matching, subprocessors - and that information is scattered across policies and documents nobody reads end to end.",
+  "challenge": "Build an organisational layer solid enough to draw conclusions from, without either overstating what the documents support or collecting personal data to do it. Every relationship had to be defensible on its own evidence.",
+  "approach": "Platforms, entities, relationships and evidence are modelled as four separate things, held as JSON outside the application logic so the research can be reviewed and corrected without touching code. Third parties carry stable identifiers, so the same organisation participates in many platform relationships without duplication. Each relationship keeps its type, stated purpose and supporting evidence, and records that could not establish either the existence or the nature of a relationship to a sufficient standard were excluded rather than softened.",
+  "role": [
+    "Researcher",
+    "Data Analyst",
+    "Data Modeller"
+  ],
+  "outcome": "A traceable organisational layer in which every edge the graph draws can be followed back to its documentary source. Deliberately curated rather than exhaustive: the purpose was a sufficiently broad and defensible evidence base, not a reconstruction of the whole ecosystem.",
+  "impact": {
+    "whyItMattered": "Provenance is the difference between a diagram and evidence. Keeping the source attached to every relationship means a reader can disagree with a specific edge rather than having to trust or reject the whole picture.",
+    "publicValue": [
+      "Makes the organisational ecosystem behind everyday platforms inspectable",
+      "Published openly for reuse and challenge"
+    ],
+    "organisationalValue": [
+      "284 relationships, each traceable to its documentary source",
+      "Records that could not be evidenced to standard were excluded rather than included with caveats",
+      "Stable identifiers allow reuse across platforms without duplication"
+    ],
+    "stakeholders": [
+      "Academic supervisors",
+      "Privacy researchers",
+      "Members of the public"
+    ]
+  },
+  "lessons": "Curating evidence is slower than gathering data, and the exclusions are the part that gives the remainder its weight. A dataset that admits what it left out is more usable than one that implies completeness.",
+  "domains": [
+    "research",
+    "data-architecture",
+    "cybersecurity",
+    "osint",
+    "knowledge-graphs",
+    "data-analytics"
+  ],
+  "skills": [
+    "research",
+    "data-modelling",
+    "data-architecture",
+    "data-analysis",
+    "information-governance",
+    "academic-writing",
+    "technical-writing"
+  ],
+  "technologies": [
+    "json",
+    "java",
+    "graph-data-models"
+  ],
+  "tools": [
+    "intellij",
+    "git",
+    "github"
+  ],
+  "thinking": [
+    "evidence-based-engineering",
+    "ethical-software-engineering",
+    "privacy-by-design",
+    "knowledge-graphs",
+    "data-driven-decision-making"
+  ],
+  "artifacts": [
+    "msc-relationship-dataset"
+  ],
+  "relatedProjects": [
+    "msc-data-exposure",
+    "msc-graph-model"
+  ]
+}

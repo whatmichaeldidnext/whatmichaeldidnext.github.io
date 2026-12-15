@@ -14,6 +14,22 @@ export async function getStaticPaths() {
 }
 
 const { project } = Astro.props;
+
+/*
+ * parentProject previously existed only as a graph edge, so sub-projects were
+ * unreachable from the page of the thing they are part of, and said nothing
+ * about what they belong to.
+ */
+const allProjects = await getCollection("projects");
+const byId = (id) => allProjects.find((p) => p.data.id === id);
+
+const parent = project.data.parentProject
+  ? byId(project.data.parentProject.replace(/^project-/, ""))
+  : undefined;
+
+const children = allProjects
+  .filter((p) => p.data.parentProject?.replace(/^project-/, "") === project.data.id)
+  .sort((a, b) => (a.data.from ?? 0) - (b.data.from ?? 0));
 ---
 
 <BaseLayout
@@ -23,6 +39,12 @@ const { project } = Astro.props;
   <MainLayout>
     <article class="project-page">
       <p class="eyebrow">Project</p>
+
+      {parent && (
+        <p class="part-of">
+          Part of <a href={`/projects/${parent.data.slug}`}>{parent.data.title}</a>
+        </p>
+      )}
 
       <h1>{project.data.title}</h1>
 
@@ -115,6 +137,20 @@ const { project } = Astro.props;
             The routine paperwork this project also produced:{" "}
             {project.data.deliverySet.join(", ")}.
           </p>
+        </section>
+      )}
+
+      {children.length > 0 && (
+        <section>
+          <h2>In this project</h2>
+          <ul class="children">
+            {children.map((child) => (
+              <li>
+                <a href={`/projects/${child.data.slug}`}>{child.data.title}</a>
+                {child.data.summary && <span> — {child.data.summary}</span>}
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

@@ -1,0 +1,6 @@
+{
+  "id": "junit",
+  "name": "JUnit 5",
+  "summary": "Java testing framework used for the unit, component and integration suite.",
+  "slug": "junit"
+}

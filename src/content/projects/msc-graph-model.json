@@ -1,0 +1,88 @@
+{
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "parentProject": "msc-data-exposure",
+  "employer": {
+    "id": "personal",
+    "relationship": "Personal project",
+    "roleTitle": "Researcher & Developer"
+  },
+  "id": "msc-graph-model",
+  "slug": "msc-graph-model",
+  "from": "2026-02-01",
+  "to": "2026-08-01",
+  "title": "Graph Model & Interactive Visualisation",
+  "summary": "The model that lets an inferred guess and an evidenced fact sit in the same picture without being mistaken for one another. Typed nodes and edges, confidence carried as edge opacity, and evidence inspectable on selection.",
+  "context": "Two very different kinds of claim had to share a view: username-to-platform edges, which are inferred and uncertain, and platform-to-third-party edges, which are independently evidenced. Drawing both as lines risks implying they carry the same weight.",
+  "challenge": "Represent user, platform and organisation in one structure - user, then inferred platform presence, then evidenced third-party relationship - while keeping the evidential distinction visible, and keep it readable as the relationship count grows.",
+  "approach": "Nodes and edges are typed, serialised as JSON and rendered with Cytoscape.js. Inferred edges inherit opacity from the confidence model, so stronger observations read as more prominent without implying certainty. Evidenced organisational edges are styled as a different relationship type entirely. Selecting any element exposes its type, stated purpose and supporting evidence, which keeps the viewport uncluttered while leaving the basis for every edge one click away.",
+  "role": [
+    "Researcher",
+    "Software Engineer",
+    "UX Designer"
+  ],
+  "outcome": "The intended structure holds, with inferred presence visibly distinct from evidenced relationships in a single view. Graph density is the honest limitation: where platforms share common third parties, congestion builds, and iterative layout and styling reduced it without resolving it. The visual clarity requirement is recorded in the report as only partially satisfied.",
+  "impact": {
+    "whyItMattered": "Showing uncertainty and evidence together, without flattening one into the other, is the representational contribution of the whole project. The graph is the argument.",
+    "publicValue": [
+      "Fragmented platform and organisational data brought into one inspectable view",
+      "Uncertainty remains visible rather than being resolved for presentational tidiness"
+    ],
+    "organisationalValue": [
+      "Two evidential states coexisting in one representation without conflation",
+      "Density limitation documented as partially met rather than quietly omitted"
+    ],
+    "stakeholders": [
+      "Academic supervisors",
+      "Privacy researchers",
+      "Members of the public"
+    ]
+  },
+  "lessons": "Graph density is a design problem that arrives later than you expect and is harder than the modelling that precedes it. Recording a requirement as partially met is more useful to the next person than claiming it outright.",
+  "domains": [
+    "knowledge-graphs",
+    "software-dev",
+    "computer-science",
+    "research",
+    "data-analytics"
+  ],
+  "skills": [
+    "system-design",
+    "software-architecture",
+    "web-development",
+    "user-experience-design",
+    "web-ui",
+    "web-ux"
+  ],
+  "technologies": [
+    "javascript",
+    "html",
+    "css",
+    "json",
+    "graph-data-models",
+    "java"
+  ],
+  "tools": [
+    "cytoscape",
+    "intellij",
+    "git",
+    "github"
+  ],
+  "thinking": [
+    "data-visualisation",
+    "visual-analytics",
+    "knowledge-graphs",
+    "human-centred-security",
+    "evidence-based-engineering"
+  ],
+  "artifacts": [
+    "msc-proof-of-concept"
+  ],
+  "relatedProjects": [
+    "msc-data-exposure",
+    "msc-inference-engine",
+    "msc-relationship-research",
+    "online-portfolio"
+  ]
+}

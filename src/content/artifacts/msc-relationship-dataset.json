@@ -1,0 +1,10 @@
+{
+  "id": "msc-relationship-dataset",
+  "name": "Third-Party Relationship Dataset",
+  "type": "dataset",
+  "summary": "Curated dataset of first-party platforms, third-party organisations, the relationships between them and the documentary evidence for each.",
+  "claim": "20 first-party platforms, 163 third-party entities, 284 evidenced organisational relationships and 363 evidence records, each retaining its documentary source, so every edge drawn in the graph can be traced back to why it is there.",
+  "status": "completed",
+  "visibility": "public",
+  "url": "https://github.com/whatmichaeldidnext/username-linked-data-relationships"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "msc-test-suite",
+  "name": "Automated Test Suite",
+  "type": "code",
+  "summary": "JUnit 5 unit, component and integration tests across data validation, observation, inference, graph construction, serialisation and end-to-end analysis.",
+  "claim": "21 test classes covering the full analysis path. The course required a test-driven method to be demonstrated rather than asserted, and this is the demonstration.",
+  "status": "completed",
+  "visibility": "public",
+  "url": "https://github.com/whatmichaeldidnext/username-linked-data-relationships"
+}

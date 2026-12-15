@@ -1,0 +1,86 @@
+{
+  "compStatus": "Completed",
+  "status": "completed",
+  "featured": false,
+  "parentProject": "msc-data-exposure",
+  "employer": {
+    "id": "personal",
+    "relationship": "Personal project",
+    "roleTitle": "Researcher & Developer"
+  },
+  "id": "msc-inference-engine",
+  "slug": "msc-inference-engine",
+  "from": "2025-11-01",
+  "to": "2026-04-01",
+  "title": "Platform Observation & Confidence Inference",
+  "summary": "The part of the MSc proof-of-concept that decides what a public HTTP response actually means. Observation is deliberately separated from inference, so the same response can carry different weight on different platforms and ambiguity survives into the result rather than being resolved away.",
+  "context": "Username-enumeration tools typically apply one rule across every service: a 200 means the account exists. Testing against known-present and known-absent usernames showed that rule cannot be justified. GitHub distinguishes cleanly, returning 200 and 404. X returns 200 for both, so a success-based rule would manufacture false positives on it every time.",
+  "challenge": "Build inference that handles inconsistent platform behaviour without either forcing a binary answer or abandoning the attempt, and keep two distinct uncertainties apart: whether a username appears to exist on a platform, and whether that account belongs to the same person.",
+  "approach": "Each platform submits the username through a predictable public endpoint, and the response is normalised into a descriptive state - success, redirect, not found, client error, server error. Those states are explicitly not conclusions. Platform-specific signal weights, established during testing, then interpret them into a confidence value. Requests are independent, so an unavailable service degrades that platform's result rather than the analysis. Confidence is qualitative, not a probability, and is never allowed to become a claim about ownership.",
+  "role": [
+    "Researcher",
+    "Software Engineer",
+    "Solution Architect"
+  ],
+  "outcome": "Platform-specific, confidence-weighted inference proved a more defensible representation of inconsistent behaviour than binary detection. Where responses were similar, confidence dropped rather than the system guessing; where absence could not be separated from another technical condition, the result stayed inconclusive rather than being recorded as absent.",
+  "impact": {
+    "whyItMattered": "The discipline here is refusing to convert an ambiguous signal into a clean answer because a clean answer is more satisfying to display. Absence of evidence is not evidence of absence, and the model is built so that distinction survives all the way to the screen.",
+    "publicValue": [
+      "Demonstrates username inference that does not overclaim identity",
+      "Avoids the false positives a universal detection rule produces"
+    ],
+    "organisationalValue": [
+      "Platform behaviour recalibrated through configuration rather than code changes",
+      "Presence uncertainty and identity uncertainty kept as separate concerns",
+      "Partial failure isolated to the affected platform"
+    ],
+    "stakeholders": [
+      "Academic supervisors",
+      "Privacy researchers",
+      "Security practitioners"
+    ]
+  },
+  "lessons": "A single detection rule across many services is a convenience for the implementer paid for by the user, in false positives. Interpreting each platform in its own context costs more to build and is the only honest option.",
+  "domains": [
+    "computer-science",
+    "cybersecurity",
+    "software-dev",
+    "research",
+    "osint"
+  ],
+  "skills": [
+    "software-architecture",
+    "system-design",
+    "research",
+    "data-analysis",
+    "ethical-risk-analysis",
+    "test-driven-development"
+  ],
+  "technologies": [
+    "java",
+    "http",
+    "rest",
+    "json",
+    "junit"
+  ],
+  "tools": [
+    "intellij",
+    "git",
+    "github",
+    "maven"
+  ],
+  "thinking": [
+    "evidence-based-engineering",
+    "privacy-by-design",
+    "human-centred-security",
+    "proving-before-committing",
+    "systems-thinking"
+  ],
+  "artifacts": [
+    "msc-test-suite"
+  ],
+  "relatedProjects": [
+    "msc-data-exposure",
+    "msc-graph-model"
+  ]
+}

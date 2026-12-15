@@ -1,0 +1,18 @@
+{
+  "id": "s35",
+  "employer": "multi",
+  "rank": 4,
+  "statement": "MSc dissertation project marked 78: a Java proof-of-concept and curated dataset of 284 evidenced organisational relationships, visualising username-linked privacy exposure as a graph while keeping inferred presence and evidenced relationships visibly distinct. Test-driven development was a course requirement to be demonstrated rather than claimed.",
+  "archetypes": [
+    1,
+    4,
+    6,
+    7,
+    8
+  ],
+  "relatedProjects": [
+    "msc-data-exposure",
+    "msc-graph-model",
+    "msc-relationship-research"
+  ]
+}
