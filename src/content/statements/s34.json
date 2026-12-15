@@ -1,0 +1,15 @@
+{
+  "id": "s34",
+  "employer": "tsa",
+  "rank": 12,
+  "statement": "Challenged a long-standing and internally trusted telecoms supplier on two fronts: escalating single-source risk on around £450,000 of hardware procurement, and, when devices arrived below the minimum supported firmware version, leading the negotiation to have the supplier bring them up to specification rather than absorbing the shortfall internally.",
+  "archetypes": [
+    2,
+    3,
+    5
+  ],
+  "relatedProjects": [
+    "aso-devices",
+    "legacy-pstn"
+  ]
+}

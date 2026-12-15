@@ -6,8 +6,8 @@
   "compStatus": "In Progress",
   "summary": "Designed and delivered a scalable endpoint fulfilment capability supporting the organisation's transition to IP communications, introducing standardised device selection, zero-touch provisioning and operational processes for fixed and mobile endpoints.",
   "context": "The Analogue Switch-Off programme required communications endpoints to be deployed across a geographically diverse estate with differing operational requirements. Success depended not simply on selecting devices, but on designing an operational model capable of provisioning, deploying and supporting endpoints consistently at enterprise scale.",
-  "challenge": "Develop a repeatable fulfilment capability capable of selecting, procuring, provisioning and deploying communication endpoints while reducing manual effort, maintaining governance and supporting multiple user personas and service requirements.",
-  "approach": "Designed an end-to-end operational framework covering device standards, approval workflows, procurement, asset management, provisioning, logistics and deployment, working with suppliers, infrastructure teams and business stakeholders to standardise endpoint configuration across fixed and mobile. The build was designed for zero-touch provisioning; the organisation elected to stage devices centrally and reship them instead, on the concern that end users would not follow the setup. That decision was argued against on delivery grounds and its cost recorded rather than absorbed quietly.",
+  "challenge": "Develop a repeatable fulfilment capability able to select, procure, provision and deploy communication endpoints at scale, while reducing manual effort and holding governance. The commercial half of that was harder than the operational half: the back-end telecoms supplier - SIP trunks, number management, device procurement - was long-standing and internally trusted, and had more than once lapsed on obligations or been slow to respond. Challenging an incumbent that the organisation has confidence in is a different problem from managing a difficult one.",
+  "approach": "Designed an end-to-end operational framework covering device standards, approval workflows, procurement, asset management, provisioning, logistics and deployment, working with suppliers, infrastructure teams and business stakeholders to standardise endpoint configuration across fixed and mobile. The build was designed for zero-touch provisioning; the organisation elected to stage devices centrally and reship them instead, on the concern that end users would not follow the setup. That decision was argued against on delivery grounds and its cost recorded rather than absorbed quietly.\n\nOn the commercial side, single-source risk on around £450,000 of hardware procurement was identified and escalated rather than left to sit with a supplier nobody was questioning. When procured desk phones then arrived on a firmware version below the minimum supported level, the position taken was that this was the supplier's obligation to put right, not an internal workload to absorb: the negotiation between the organisation and the supplier was led from this role, pressing for devices received to be brought up to at least the minimum supported version.",
   "role": [
     "Senior Technical Project Manager",
     "Business Analyst",
@@ -15,9 +15,9 @@
     "Vendor Manager",
     "Product Manager"
   ],
-  "outcome": "Established a repeatable enterprise deployment capability covering around 1,500 devices - roughly 1,200 desk phones and 300 cordless handsets - with standardised configuration, governed procurement and a scalable foundation for future communications deployments.",
+  "outcome": "Established a repeatable enterprise deployment capability covering around 1,500 devices - roughly 1,200 desk phones and 300 cordless handsets - with standardised configuration, governed procurement and a scalable foundation for future communications deployments. The single-source exposure and the firmware shortfall are both on record as supplier obligations rather than absorbed quietly, which is the part that changes how the next conversation with that supplier starts.",
   "impact": {
-    "whyItMattered": "The endpoint strategy transformed device deployment from individual hardware requests into a repeatable operational capability that supported large-scale communications modernisation while improving user experience and operational efficiency.",
+    "whyItMattered": "Endpoint strategy turned device deployment from individual hardware requests into a repeatable capability. The less visible half was commercial: a supplier everyone trusted was concentrating risk and delivering below specification, and saying so is harder than managing a supplier nobody likes.",
     "publicValue": [
       "Supported reliable access to modern communications services",
       "Improved consistency of user experience across geographically dispersed locations",
@@ -25,10 +25,12 @@
       "Reduced deployment delays for operational teams"
     ],
     "organisationalValue": [
-      "Standardised endpoint selection and lifecycle management",
-      "Reduced administrative overhead through zero-touch provisioning",
+      "Standardised endpoint selection and lifecycle management across around 1,500 devices",
+      "Single-source risk on around £450,000 of hardware procurement identified and escalated",
+      "Firmware shortfall on delivered devices pursued as a supplier obligation rather than absorbed internally",
       "Improved governance across procurement and asset management",
-      "Created a scalable fulfilment model supporting future technology programmes"
+      "The cost of staging centrally rather than shipping zero-touch recorded at the point of decision",
+      "A scalable fulfilment model supporting future technology programmes"
     ],
     "stakeholders": [
       "Operational teams",
@@ -40,7 +42,7 @@
       "External suppliers"
     ]
   },
-  "lessons": "Large-scale endpoint deployment is an operational design problem rather than a technical one. The corollary is that a decision to stage centrally rather than ship zero-touch is a delivery cost rather than a preference, and it is worth sizing that cost in hours at the point the decision is taken rather than discovering it afterwards.",
+  "lessons": "Large-scale endpoint deployment is an operational design problem rather than a technical one. The two commercial lessons sit alongside it. A decision to stage centrally rather than ship zero-touch is a delivery cost rather than a preference, and worth sizing in hours when it is taken. And an incumbent supplier's standing inside an organisation is not evidence about their delivery: the trust is usually older than the current contract.",
   "status": "active",
   "featured": false,
   "from": "2024-01-15",
@@ -59,7 +61,8 @@
     "network-infrastructure",
     "entra",
     "intune",
-    "vendor-relations"
+    "vendor-relations",
+    "commercial-management"
   ],
   "skills": [
     "programme-management",
@@ -72,7 +75,9 @@
     "service-transition",
     "technical-documentation",
     "project-leadership",
-    "business-case"
+    "business-case",
+    "supplier-negotiation",
+    "cost-modelling"
   ],
   "technologies": [
     "microsoft-teams",
@@ -96,7 +101,8 @@
     "service-design",
     "automation-first",
     "operational-excellence",
-    "continuous-improvement"
+    "continuous-improvement",
+    "total-cost-of-ownership"
   ],
   "artifacts": [],
   "relatedProjects": [

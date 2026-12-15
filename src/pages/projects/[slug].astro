@@ -74,6 +74,40 @@ const { project } = Astro.props;
         </section>
       )}
 
+      {project.data.impact && (
+        <section class="impact">
+          <h2>Impact</h2>
+
+          {project.data.impact.whyItMattered && (
+            <p>{project.data.impact.whyItMattered}</p>
+          )}
+
+          {project.data.impact.publicValue?.length > 0 && (
+            <>
+              <h3>Public value</h3>
+              <ul>
+                {project.data.impact.publicValue.map((item) => <li>{item}</li>)}
+              </ul>
+            </>
+          )}
+
+          {project.data.impact.organisationalValue?.length > 0 && (
+            <>
+              <h3>Organisational value</h3>
+              <ul>
+                {project.data.impact.organisationalValue.map((item) => <li>{item}</li>)}
+              </ul>
+            </>
+          )}
+
+          {project.data.impact.stakeholders?.length > 0 && (
+            <p class="stakeholders">
+              Stakeholders: {project.data.impact.stakeholders.join(", ")}.
+            </p>
+          )}
+        </section>
+      )}
+
       {project.data.deliverySet && project.data.deliverySet.length > 0 && (
         <section>
           <h2>Delivery set</h2>
