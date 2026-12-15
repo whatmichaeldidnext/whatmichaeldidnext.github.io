@@ -1,6 +1,6 @@
 {
   "id": "asset-inventory",
-  "title": "Live Estate Asset Record",
+  "title": "Communications Estate Asset Inventory",
   "slug": "asset-inventory",
   "compStatus": "Completed",
   "status": "completed",
@@ -80,11 +80,11 @@
   ],
   "relatedProjects": [
     "aso-datalake",
-    "aso-devices",
-    "aso-telecoms"
+    "aso-devices"
   ],
   "deliverySet": [
     "Data Dictionary",
     "Data Quality Framework"
-  ]
+  ],
+  "parentProject": "aso-telecoms"
 }
