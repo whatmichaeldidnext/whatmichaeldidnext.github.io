@@ -1,10 +1,10 @@
 {
   "id": "msc-dissertation",
-  "name": "Final MSc Dissertation",
+  "name": "MSc Project Report",
   "type": "report",
-  "summary": "Final dissertation examining graph-based visualisation of username-linked data exposure.",
-  "status": "in-progress",
-  "visibility": "redacted",
-  "url": null,
-  "claim": "The full dissertation, literature review and evaluation behind the graph-based data exposure research."
+  "summary": "The full project report: research questions, methodology, design decisions, evaluation and limitations behind the graph-based data exposure research.",
+  "status": "completed",
+  "visibility": "public",
+  "url": "https://github.com/whatmichaeldidnext/username-linked-data-relationships/blob/main/docs/project-report.pdf",
+  "claim": "The 66-page report behind the proof-of-concept, marked 78. Published in full, including the limitations the evaluation records rather than only the parts that worked."
 }
