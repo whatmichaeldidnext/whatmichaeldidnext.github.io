@@ -1,0 +1,14 @@
+{
+  "id": "s20",
+  "employer": "lbth",
+  "statement": "Eight weeks into a local authority, had to tell a politically exposed sponsor that the roadmap being reported against was not accurate. Rather than ask her to abandon it, proposed keeping the overall roadmap while treating every deliverable within it as iterative, and proved the approach on a single deliverable run concurrently against a conventional one. The comparison made the case.",
+  "archetypes": [
+    1,
+    3,
+    6
+  ],
+  "relatedProjects": [
+    "crm-implementation"
+  ],
+  "rank": 4
+}

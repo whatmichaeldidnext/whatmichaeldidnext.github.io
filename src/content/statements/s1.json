@@ -1,0 +1,15 @@
+{
+  "id": "s1",
+  "employer": "tsa",
+  "statement": "When the incumbent provider moved to double per-line pricing on around 1,000 PSTN and ISDN lines — roughly £228,000 a year of additional cost — under threat of terminating the entire comms estate, recommended immediate migration and delivered all 1,000 lines inside five working days with no additional internal resource, building a temporary diversion facility to hold service for around 350 sites through the port window.",
+  "archetypes": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "relatedProjects": [
+    "legacy-pstn"
+  ],
+  "rank": 2
+}

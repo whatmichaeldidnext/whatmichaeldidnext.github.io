@@ -1,0 +1,15 @@
+{
+  "id": "s17",
+  "employer": "tsa",
+  "statement": "Found that tenant-wide changes affecting 12,000 users were being made on trust, with no separated development, test or live environments. Required separation as a condition of the project and refused to accept untested deployment into live.",
+  "archetypes": [
+    1,
+    5,
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "aso-telecoms"
+  ],
+  "rank": 12
+}

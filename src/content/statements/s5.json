@@ -1,0 +1,14 @@
+{
+  "id": "s5",
+  "employer": "lbth",
+  "statement": "Restructured delivery into iterative cycles and brought development in-house from external consultancy, assessed by portfolio leadership as £1.5M of savings and avoided spend across the programme.",
+  "archetypes": [
+    1,
+    2,
+    3
+  ],
+  "relatedProjects": [
+    "crm-implementation"
+  ],
+  "rank": 2
+}

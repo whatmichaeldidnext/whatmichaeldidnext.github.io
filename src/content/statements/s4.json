@@ -1,0 +1,16 @@
+{
+  "id": "s4",
+  "employer": "tsa",
+  "statement": "Reduced recurring telephony cost by around 78%, from circa £228,000 to circa £50,000 a year, inclusive of Microsoft licensing and SIP trunk charges. Licensing is now the largest single line in that cost base, which is the first question any finance director asks.",
+  "archetypes": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "relatedProjects": [
+    "aso-telecoms",
+    "legacy-pstn"
+  ],
+  "rank": 3
+}

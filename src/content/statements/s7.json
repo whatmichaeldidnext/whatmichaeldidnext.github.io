@@ -1,0 +1,15 @@
+{
+  "id": "s7",
+  "employer": "tsa",
+  "statement": "Throttled licence procurement to batches of 100 against actual deployment rather than buying ahead against a plan, so an eight-month delay carried no licence waste at all.",
+  "archetypes": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "relatedProjects": [
+    "aso-devices"
+  ],
+  "rank": 13
+}

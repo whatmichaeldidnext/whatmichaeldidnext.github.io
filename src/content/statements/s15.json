@@ -1,0 +1,14 @@
+{
+  "id": "s15",
+  "employer": "tsa",
+  "statement": "Deploying Copilot agents, scoped grounding data deliberately to templates and processes with no access to historical delivery data, and had the known permission-inheritance exposure mitigated before deployment rather than discovered afterwards.",
+  "archetypes": [
+    6,
+    7,
+    8
+  ],
+  "relatedProjects": [
+    "copilot-ai-governance"
+  ],
+  "rank": 18
+}

@@ -1,0 +1,15 @@
+{
+  "id": "s11",
+  "employer": "tsa",
+  "statement": "Grouped all organisational functions into eight service patterns delivered from a single standardised, PowerShell-automated build, designed for extensibility and low-interruption change, now owned by the receiving team.",
+  "archetypes": [
+    2,
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "aso-telecoms",
+    "ms-teams-calling"
+  ],
+  "rank": 8
+}

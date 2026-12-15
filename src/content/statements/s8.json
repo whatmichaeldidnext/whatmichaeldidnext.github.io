@@ -1,0 +1,14 @@
+{
+  "id": "s8",
+  "employer": "tsa",
+  "statement": "Identified and escalated single-source risk on around £450,000 of hardware procurement. When the devices arrived below minimum supported firmware, led the negotiation to have the supplier remediate.",
+  "archetypes": [
+    2,
+    3,
+    5
+  ],
+  "relatedProjects": [
+    "aso-devices"
+  ],
+  "rank": 11
+}

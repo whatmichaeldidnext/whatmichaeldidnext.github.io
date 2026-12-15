@@ -1,0 +1,17 @@
+{
+  "id": "s31",
+  "employer": "tsa",
+  "statement": "Built the asset inventory the organisation lacked, covering an estate split across seven providers with no maintained records. It is now used by infrastructure, operations and security as the reference for live estate where vendor tooling cannot identify specifics, and has shaped the requirements taken to a replacement platform now in procurement.",
+  "archetypes": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "asset-inventory"
+  ],
+  "rank": 7
+}

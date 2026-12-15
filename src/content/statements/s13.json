@@ -1,0 +1,14 @@
+{
+  "id": "s13",
+  "employer": "lbth",
+  "statement": "Helped deliver a data warehouse consolidating a legacy estate of duplicated third-party tools — booking, finance and tracking systems that were rebranded versions of the same function, retained because they had always been used.",
+  "archetypes": [
+    4,
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "crm-implementation"
+  ],
+  "rank": 5
+}

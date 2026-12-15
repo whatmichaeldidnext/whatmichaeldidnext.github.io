@@ -1,0 +1,222 @@
+---
+import { MainLayout, BaseLayout, SectionHeader } from "../components";
+import { getCollection } from "astro:content";
+
+const statements = (await getCollection("statements")).map((e) => e.data);
+const archetypes = (await getCollection("archetypes"))
+  .map((e) => e.data)
+  .sort((a, b) => a.number - b.number);
+const qualifications = (await getCollection("qualifications")).map((e) => e.data);
+
+const EMPLOYERS = [
+  { key: "tsa", name: "The Salvation Army, UK & Ireland Territory", role: "Senior Technical Project Manager", dates: "Dec 2023 – present" },
+  { key: "daintta", name: "Daintta Ltd", role: "Consulting Technical Project Manager", dates: "Nov 2022 – Dec 2023" },
+  { key: "lbth", name: "London Borough of Tower Hamlets", role: "Digital & Transformation Project Manager (maternity cover)", dates: "May 2021 – Nov 2022" },
+  { key: "bt", name: "BT Group", role: "Project Manager, BT Enterprise — previously Complex SIP & ITSM Delivery Manager, BT Retail", dates: "Jul 2016 – May 2021" },
+  { key: "multi", name: "Across roles", role: "", dates: "" },
+];
+
+const payload = { statements, archetypes, employers: EMPLOYERS };
+---
+
+<BaseLayout
+  title="Build a CV | Michael Charles"
+  description="Assemble a CV tailored to the role you are hiring for, from an evidence-backed statement library."
+>
+  <MainLayout>
+    <section class="cv-page">
+      <div class="no-print">
+        <SectionHeader
+          eyebrow="Tailored CV"
+          title="Build the CV for the role you're hiring for"
+          intro="Every statement below is backed by evidence from real delivery, and tagged to the kinds of role it actually speaks to. Pick an archetype and the CV assembles itself from the statements that fit."
+        />
+
+        <div class="picker" id="picker">
+          {archetypes.map((a) => (
+            <button class="chip" data-arch={a.number} type="button">
+              <span class="chip-name">{a.name}</span>
+              <span class="chip-sum">{a.summary}</span>
+            </button>
+          ))}
+        </div>
+
+        <div class="controls">
+          <label>Length
+            <select id="opt-len">
+              <option value="3" selected>One page</option>
+              <option value="5">Two pages</option>
+              <option value="99">Everything</option>
+            </select>
+          </label>
+          <label><input type="checkbox" id="opt-vetting" checked /> Include vetting status</label>
+          <label><input type="checkbox" id="opt-lab" checked /> Include home lab</label>
+          <label><input type="checkbox" id="opt-coffee" checked /> Include the coffee machine</label>
+          <button class="print-btn" id="print-btn" type="button">Print / Save as PDF</button>
+        </div>
+        <p class="hint" id="hint"></p>
+      </div>
+
+      <article class="cv" id="cv">
+        <header class="cv-head">
+          <h1>Michael Charles</h1>
+          <p class="cv-role" id="cv-role"></p>
+          <p class="cv-contact">Brentwood, Essex · hello@whatmichaeldidnext.co.uk · linkedin.com/in/whatmichaeldidnext · whatmichaeldidnext.co.uk</p>
+        </header>
+
+        <section class="cv-block">
+          <h2>Profile</h2>
+          <p id="cv-profile"></p>
+          <p id="cv-vetting" class="cv-vetting"></p>
+        </section>
+
+        <section class="cv-block">
+          <h2>Experience</h2>
+          <div id="cv-experience"></div>
+        </section>
+
+        <section class="cv-block">
+          <h2>Education & Certification</h2>
+          <ul class="cv-quals">
+            {qualifications
+              .slice()
+              .sort((a, b) => {
+                const ORDER = ["msc-computer-science", "ba-english", "prince2-practitioner",
+                  "apm-pmq", "comptia-security-plus", "apm-pfq", "prince2-foundation"];
+                const ia = ORDER.indexOf(a.id), ib = ORDER.indexOf(b.id);
+                return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+              })
+              .map((q) => (
+                <li>
+                  <strong>{q.name}</strong>
+                  {q.awardingBody ? <span> — {q.awardingBody}</span> : null}
+                  {q.awarded ? <span> ({q.awarded})</span> : null}
+                </li>
+              ))}
+          </ul>
+        </section>
+
+        <section class="cv-block" id="cv-lab-block">
+          <h2>Home Lab</h2>
+          <p>Four-node Proxmox cluster, Debian and Ubuntu, Docker, Pi-hole DNS filtering and firewall, Prometheus monitoring. Previously AWS-hosted.</p>
+        </section>
+      </article>
+    </section>
+
+    <script is:inline set:html={`window.__CV = ${JSON.stringify(payload)};`} />
+
+    <script is:inline>
+      (function () {
+        const D = window.__CV;
+        const PROFILES = {
+          "Defining done when the client cannot":
+            "Technical delivery manager whose most consistent contribution across three organisations has been defining what done means when the client cannot: extracting requirements stakeholders could not specify, and translating them for the teams who had to build against them. Currently runs a circa £15M portfolio covering infrastructure, cyber security and data.",
+          "What gets built outlives the project":
+            "Technical delivery manager who designs handover so the work survives it. Four artefacts across two organisations remain in use by other teams after the projects that produced them closed. Currently runs a circa £15M portfolio covering infrastructure, cyber security and data.",
+          "Proving before committing":
+            "Technical delivery manager who settles architecture and method questions with a pilot rather than a position. Device architectures eliminated on piloted evidence, delivery methods proved against a conventional comparator, lines proved dead before they were ceased. Currently runs a circa £15M portfolio covering infrastructure, cyber security and data.",
+          "The information governance thread":
+            "Technical delivery manager with a consistent security and information-governance record across four employers: emergency network response for a central government department, requirements elicitation for Home Office cyber risk reporting, and an organisation's first AI impact assessment. CompTIA Security+ and an MSc Computer Science with a cyber focus behind it.",
+        };
+        const VETTING = "Vetting: BPSS and DBS held. NPPV Level 2 previously held. SC application was in progress at the point of leaving the sponsoring employer and did not conclude; the delay sat with the department.";
+        const COFFEE = "Oversaw the successful installation of a coffee machine, delivered to time and budget.";
+
+        const picker = document.getElementById("picker");
+        const hint = document.getElementById("hint");
+        let current = 2;
+
+        function render(n) {
+          current = n;
+          const arch = D.archetypes.find((a) => a.number === n);
+          document.querySelectorAll(".chip").forEach((c) =>
+            c.classList.toggle("on", Number(c.dataset.arch) === n)
+          );
+          document.getElementById("cv-role").textContent = arch.name;
+          document.getElementById("cv-profile").textContent =
+            PROFILES[arch.leadWith] || PROFILES["What gets built outlives the project"];
+
+          const vet = document.getElementById("opt-vetting").checked;
+          document.getElementById("cv-vetting").textContent = vet ? VETTING : "";
+
+          document.getElementById("cv-lab-block").style.display =
+            document.getElementById("opt-lab").checked ? "" : "none";
+
+          const picked = D.statements.filter((s) => s.archetypes.includes(n));
+          const out = [];
+          D.employers.forEach((emp) => {
+            const cap = Number(document.getElementById("opt-len").value);
+            let mine = picked
+              .filter((s) => s.employer === emp.key)
+              .sort((a, b) => (a.rank || 99) - (b.rank || 99))
+              .slice(0, emp.key === "multi" ? Math.min(2, cap) : cap);
+            if (emp.key === "tsa" && document.getElementById("opt-coffee").checked && n !== 1) {
+              mine = mine.concat([{ statement: COFFEE }]);
+            }
+            if (!mine.length) return;
+            const head =
+              emp.key === "multi"
+                ? '<h3 class="cv-emp">' + emp.name + "</h3>"
+                : '<h3 class="cv-emp">' + emp.name + '</h3><p class="cv-meta">' + emp.role + " · " + emp.dates + "</p>";
+            out.push(
+              '<div class="cv-role-block">' + head + "<ul>" +
+                mine.map((s) => "<li>" + s.statement + "</li>").join("") +
+              "</ul></div>"
+            );
+          });
+          document.getElementById("cv-experience").innerHTML = out.join("");
+
+          const shown = document.querySelectorAll("#cv-experience li").length;
+          hint.textContent =
+            "Showing " + shown + " of " + picked.length + " statements that match this archetype." +
+            (n === 1
+              ? " The coffee machine is held back automatically: scored competency sifts read every bullet literally."
+              : "");
+        }
+
+        picker.addEventListener("click", function (e) {
+          const btn = e.target.closest(".chip");
+          if (btn) render(Number(btn.dataset.arch));
+        });
+        ["opt-vetting", "opt-lab", "opt-coffee", "opt-len"].forEach(function (id) {
+          document.getElementById(id).addEventListener("change", function () { render(current); });
+        });
+        document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+        render(2);
+      })();
+    </script>
+  </MainLayout>
+</BaseLayout>
+
+<style>
+  .cv-page { margin-block: clamp(2rem, 5vw, 3rem); }
+  .picker { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .75rem; margin-block: 1.5rem; }
+  .chip { text-align: left; background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: .85rem 1rem; color: inherit; cursor: pointer; font: inherit; transition: border-color .15s, background .15s; }
+  .chip:hover { border-color: #64748b; }
+  .chip.on { border-color: #3b82f6; background: #13203a; }
+  .chip-name { display: block; font-weight: 600; font-size: .95rem; }
+  .chip-sum { display: block; margin-top: .35rem; font-size: .8rem; color: #94a3b8; line-height: 1.45; }
+  .controls { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: .5rem; font-size: .9rem; }
+  .controls label { display: inline-flex; gap: .4rem; align-items: center; color: #cbd5e1; }
+  .print-btn { margin-left: auto; background: #2563eb; color: #fff; border: 0; border-radius: 8px; padding: .6rem 1.1rem; font: inherit; font-weight: 600; cursor: pointer; }
+  .hint { font-size: .8rem; color: #94a3b8; margin-bottom: 2rem; }
+  .cv { background: #fff; color: #111; border-radius: 12px; padding: clamp(1.5rem, 4vw, 3rem); max-width: 60rem; }
+  .cv h1 { margin: 0; font-size: 1.9rem; letter-spacing: -.02em; }
+  .cv-role { margin: .2rem 0 .1rem; font-weight: 600; color: #334155; }
+  .cv-contact { margin: 0 0 1.25rem; font-size: .82rem; color: #475569; }
+  .cv-head { border-bottom: 2px solid #111; padding-bottom: .9rem; margin-bottom: 1.4rem; }
+  .cv-block { margin-bottom: 1.6rem; }
+  .cv-block h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .09em; color: #475569; border-bottom: 1px solid #cbd5e1; padding-bottom: .3rem; margin: 0 0 .8rem; }
+  .cv-vetting { font-size: .86rem; color: #334155; margin-top: .6rem; }
+  .cv-emp { margin: 0; font-size: 1.02rem; }
+  .cv-meta { margin: .1rem 0 .5rem; font-size: .84rem; color: #475569; }
+  .cv-role-block { margin-bottom: 1.1rem; }
+  .cv ul { margin: 0; padding-left: 1.1rem; }
+  .cv li { margin-bottom: .45rem; line-height: 1.5; font-size: .9rem; }
+  .cv-quals li { margin-bottom: .3rem; }
+  @media print {
+    .no-print, aside, nav, footer { display: none !important; }
+    .cv { background: #fff; color: #000; padding: 0; max-width: none; border-radius: 0; }
+    .cv-page { margin: 0; }
+    .cv-role-block { break-inside: avoid; }
+  }
+</style>

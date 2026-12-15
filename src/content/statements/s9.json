@@ -1,0 +1,16 @@
+{
+  "id": "s9",
+  "employer": "tsa",
+  "statement": "Consolidated seven comms providers and two ISPs into a single SIP trunking provider plus Microsoft, and authored the move-versus-stay-versus-do-nothing rationale underpinning the exit decision.",
+  "archetypes": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "relatedProjects": [
+    "aso-telecoms",
+    "legacy-pstn"
+  ],
+  "rank": 9
+}

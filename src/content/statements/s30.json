@@ -1,0 +1,15 @@
+{
+  "id": "s30",
+  "employer": "lbth",
+  "statement": "Running change and live service through one team, reserved a stabilisation sprint after every release so defects never competed with features, pre-negotiated enhancement scope before each deliverable, prioritised faults by ongoing cost to the organisation, and held a standing rule that anything unscheduled went into the next MVP rather than the current release.",
+  "archetypes": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "relatedProjects": [
+    "crm-implementation"
+  ],
+  "rank": 6
+}

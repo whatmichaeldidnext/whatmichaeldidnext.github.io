@@ -1,0 +1,14 @@
+{
+  "id": "s28",
+  "employer": "daintta",
+  "statement": "Built the PMO standard for a consultancy that grew from roughly 20 people to roughly 75 across thirteen months, in use on around 30 live projects on departure — templated exceptions and caveats, forecasting, RAID and folder structures any new engagement could be pointed at.",
+  "archetypes": [
+    1,
+    2,
+    7
+  ],
+  "relatedProjects": [
+    "pmo-framework"
+  ],
+  "rank": 1
+}

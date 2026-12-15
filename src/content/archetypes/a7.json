@@ -1,0 +1,8 @@
+{
+  "id": "a7",
+  "number": 7,
+  "name": "Technical Design Authority / Architecture Governance",
+  "slug": "design-authority",
+  "summary": "Standards ownership, design assurance, architectural decision records, technical risk acceptance.",
+  "leadWith": "What gets built outlives the project"
+}

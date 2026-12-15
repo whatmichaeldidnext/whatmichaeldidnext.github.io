@@ -1,0 +1,13 @@
+{
+  "id": "s12",
+  "employer": "tsa",
+  "statement": "Recommended multi-domain authentication and authenticating VLANs to resolve a port-level constraint. The recommendation was declined as requiring unplanned infrastructure change, and the workaround has since consumed around 400 hours of manual staging — which is the evidence the original recommendation was right.",
+  "archetypes": [
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "network-readiness"
+  ],
+  "rank": 16
+}

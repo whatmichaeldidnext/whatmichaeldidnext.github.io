@@ -1,0 +1,18 @@
+{
+  "id": "s25",
+  "employer": "multi",
+  "statement": "Four things built remain in use by other teams after handover: an asset record three functions still rely on where vendor tooling falls short, an AI DPIA still underpinning policy, a standardised automated build owned by its receiving team, and PMO frameworks reused across subsequent client engagements.",
+  "archetypes": [
+    1,
+    2,
+    5,
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "asset-inventory",
+    "copilot-ai-governance",
+    "pmo-framework"
+  ],
+  "rank": 2
+}

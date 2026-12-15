@@ -1,0 +1,15 @@
+{
+  "id": "s24",
+  "employer": "tsa",
+  "statement": "Designed handover rather than performing it, embedding two of the receiving team's engineers as project resource so they held both the build and the reasoning behind it.",
+  "archetypes": [
+    1,
+    2,
+    5,
+    7
+  ],
+  "relatedProjects": [
+    "aso-telecoms"
+  ],
+  "rank": 10
+}

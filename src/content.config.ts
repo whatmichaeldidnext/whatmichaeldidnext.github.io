@@ -236,6 +236,41 @@ const organisations = defineCollection({
 });
 
 /**
+ * CV statements
+ *
+ * The reusable statement library. Each statement is evidence-backed and tagged
+ * to the role archetypes it serves, so /cv can assemble a tailored CV from them.
+ */
+
+const statements = defineCollection({
+	loader: glob({ base: "./src/content/statements", pattern: "**/*.json" }),
+	schema: z.object({
+		id: optionalString,
+		employer: optionalString,
+		statement: z.string(),
+		archetypes: z.array(z.number()).optional().default([]),
+		rank: z.number().optional().default(99),
+		relatedProjects: stringArray,
+	}),
+});
+
+/**
+ * Role archetypes
+ */
+
+const archetypes = defineCollection({
+	loader: glob({ base: "./src/content/archetypes", pattern: "**/*.json" }),
+	schema: z.object({
+		id: optionalString,
+		number: z.number(),
+		name: z.string(),
+		slug: optionalString,
+		summary: optionalString,
+		leadWith: optionalString,
+	}),
+});
+
+/**
  * Evidence artifacts
  *
  * Deliverables produced on a project. Most are not publishable, so an
@@ -319,4 +354,6 @@ export const collections = {
 	organisations,
 	artifacts,
 	qualifications,
+	statements,
+	archetypes,
 };

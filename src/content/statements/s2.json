@@ -1,0 +1,15 @@
+{
+  "id": "s2",
+  "employer": "tsa",
+  "statement": "Used an eight-month authentication dependency outside the project's remit to pull forward everything not downstream of the blocker — the system build, preparatory work and documentation — so no part of the programme was idle, while keeping pressure on the owning team throughout.",
+  "archetypes": [
+    1,
+    2,
+    5,
+    7
+  ],
+  "relatedProjects": [
+    "network-readiness"
+  ],
+  "rank": 15
+}

@@ -1,0 +1,17 @@
+{
+  "id": "s22",
+  "employer": "multi",
+  "statement": "Across three organisations, defined what done means when the client cannot: extracting requirements Home Office stakeholders could not specify and translating them for developers outside the client environment; advising DWP on structuring work the employer did not supply; and diagnosing that a stalled programme was failing on acceptance criteria rather than execution.",
+  "archetypes": [
+    1,
+    2,
+    6,
+    7
+  ],
+  "relatedProjects": [
+    "hocs-requirements",
+    "dwp-infrastructure-delivery",
+    "crm-implementation"
+  ],
+  "rank": 1
+}
