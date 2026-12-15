@@ -104,19 +104,20 @@
     "change-management",
     "continuous-improvement"
   ],
-  "artifacts": [
-    "migration-strategy",
-    "deployment-playbook",
-    "communications-plan",
-    "training-materials",
-    "service-transition-plan",
-    "endpoint-standard",
-    "teams-calling-migration-plan"
-  ],
+  "artifacts": [],
   "relatedProjects": [
     "aso-devices",
     "aso-telecoms",
     "legacy-pstn",
     "network-readiness"
+  ],
+  "deliverySet": [
+    "Communications Plan",
+    "Endpoint Standard",
+    "Migration Strategy",
+    "Service Transition Plan",
+    "Teams Calling Deployment Playbook",
+    "Teams Calling Migration Plan",
+    "Training Materials"
   ]
 }

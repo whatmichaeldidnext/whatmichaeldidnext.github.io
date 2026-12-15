@@ -5,5 +5,6 @@
   "summary": "Prototype application demonstrating constrained username-linked exposure visualisation.",
   "status": "planned",
   "visibility": "redacted",
-  "url": null
+  "url": null,
+  "claim": "A working application demonstrating confidence-based inference rather than deterministic identification, with misuse constraints built in."
 }

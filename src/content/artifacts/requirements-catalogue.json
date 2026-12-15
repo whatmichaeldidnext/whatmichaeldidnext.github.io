@@ -5,5 +5,6 @@
   "summary": "Elicited and translated requirements passed to development teams working outside the client environment.",
   "status": "completed",
   "visibility": "private",
-  "url": ""
+  "url": "",
+  "claim": "Let development teams working outside the client environment build against agreed intent rather than assumption."
 }

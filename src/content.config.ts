@@ -149,6 +149,8 @@ const projects = defineCollection({
 		tools: stringArray,
 		thinking: stringArray,
 		artifacts: stringArray,
+		/* Routine delivery paperwork: named on the project, not modelled as nodes. */
+		deliverySet: stringArray,
 		qualifications: stringArray,
 		relatedProjects: stringArray,
 
@@ -271,11 +273,12 @@ const archetypes = defineCollection({
 });
 
 /**
- * Evidence artifacts
+ * Artefacts
  *
- * Deliverables produced on a project. Most are not publishable, so an
- * artifact is listed by name and visibility rather than by link: the graph
- * shows that evidence exists even where the document itself cannot be shared.
+ * Deliverables that changed something or are still in use. Most cannot be
+ * published, so an artefact is listed by name, by what it changed, and by its
+ * visibility, rather than by link. Routine delivery paperwork is not an
+ * artefact: it lives on the project as deliverySet.
  */
 
 const artifacts = defineCollection({
@@ -287,6 +290,12 @@ const artifacts = defineCollection({
 		type: optionalString,
 		status: optionalString,
 		url: optionalString,
+		/*
+		 * What this changed, or who still uses it. Required: an artefact that
+		 * cannot answer that is an inventory entry, not evidence of anything,
+		 * and belongs in a project's deliverySet instead.
+		 */
+		claim: z.string().min(1),
 	}),
 });
 

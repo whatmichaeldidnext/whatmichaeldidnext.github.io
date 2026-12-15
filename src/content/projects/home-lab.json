@@ -64,11 +64,12 @@
     "continuous-improvement",
     "human-centred-security"
   ],
-  "artifacts": [
-    "home-lab-build"
-  ],
+  "artifacts": [],
   "relatedProjects": [
     "msc-data-exposure",
     "online-portfolio"
+  ],
+  "deliverySet": [
+    "Home Lab Build Notes"
   ]
 }

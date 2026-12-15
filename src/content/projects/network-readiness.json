@@ -79,12 +79,14 @@
   ],
   "artifacts": [
     "architecture-decision-record",
-    "risk-register",
     "poc-findings"
   ],
   "relatedProjects": [
     "aso-devices",
     "aso-telecoms",
     "legacy-pstn"
+  ],
+  "deliverySet": [
+    "Risk Register"
   ]
 }

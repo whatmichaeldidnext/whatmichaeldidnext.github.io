@@ -93,6 +93,13 @@ for (const name of COLLECTIONS) {
             }
         }
 
+        if (name === "artifacts" && !data.claim) {
+            errors.push(
+                `${file}: artefact has no claim. Say what it changed or who still uses it, ` +
+                `or move it to the project's deliverySet.`
+            );
+        }
+
         if (name !== "projects") continue;
 
         const employerId = data.employer?.id;

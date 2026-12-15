@@ -97,21 +97,22 @@
     "operational-excellence",
     "continuous-improvement"
   ],
-  "artifacts": [
-    "endpoint-standards",
-    "deployment-framework",
-    "zero-touch-fulfilment-process",
-    "device-catalogue",
-    "deployment-governance",
-    "asset-lifecycle-model",
-    "device-standard-catalogue",
-    "zero-touch-process-map",
-    "training-material"
-  ],
+  "artifacts": [],
   "relatedProjects": [
     "ms-teams-calling",
     "legacy-pstn",
     "network-readiness",
     "aso-datalake"
+  ],
+  "deliverySet": [
+    "Asset Lifecycle Model",
+    "Deployment Framework",
+    "Deployment Governance Model",
+    "Device Catalogue",
+    "Device Standard Catalogue",
+    "Endpoint Standards",
+    "User Training Material",
+    "Zero-Touch Fulfilment Process",
+    "Zero-Touch Process Map"
   ]
 }

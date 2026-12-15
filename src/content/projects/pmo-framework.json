@@ -83,16 +83,18 @@
     "operational-excellence"
   ],
   "artifacts": [
-    "project-delivery-framework",
-    "project-lifecycle-model",
-    "governance-framework",
-    "project-templates",
-    "reporting-standards",
-    "best-practice-guide",
-    "knowledge-library",
-    "training-material"
+    "project-delivery-framework"
   ],
   "relatedProjects": [
     "hocs-requirements"
+  ],
+  "deliverySet": [
+    "Best Practice Guide",
+    "Governance Framework",
+    "Knowledge Library",
+    "Project Lifecycle Model",
+    "Project Templates",
+    "Reporting Standards",
+    "User Training Material"
   ]
 }

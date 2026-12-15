@@ -5,5 +5,6 @@
   "summary": "JSON collection schemas defining projects, domains, skills, technologies, tools, thinking, artifacts and qualifications, and the relationships between them.",
   "status": "completed",
   "visibility": "public",
-  "url": "https://github.com/whatmichaeldidnext/whatmichaeldidnext.github.io"
+  "url": "https://github.com/whatmichaeldidnext/whatmichaeldidnext.github.io",
+  "claim": "The schema every record on this site is built from, and what the experience graph draws its edges from."
 }

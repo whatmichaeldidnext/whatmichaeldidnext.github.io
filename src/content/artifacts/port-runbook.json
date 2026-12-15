@@ -5,5 +5,6 @@
   "summary": "Per-site porting runbook agreed directly with the incoming provider, with required details supplied up front.",
   "status": "completed",
   "visibility": "private",
-  "url": ""
+  "url": "",
+  "claim": "Made a five-working-day migration of around 1,000 lines possible, by agreeing the per-site process and required details with the incoming provider up front."
 }

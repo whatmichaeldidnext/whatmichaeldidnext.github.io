@@ -76,13 +76,15 @@
     "systems-thinking"
   ],
   "artifacts": [
-    "asset-inventory-record",
-    "data-dictionary",
-    "data-quality-framework"
+    "asset-inventory-record"
   ],
   "relatedProjects": [
     "aso-datalake",
     "aso-devices",
     "aso-telecoms"
+  ],
+  "deliverySet": [
+    "Data Dictionary",
+    "Data Quality Framework"
   ]
 }

@@ -74,6 +74,16 @@ const { project } = Astro.props;
         </section>
       )}
 
+      {project.data.deliverySet && project.data.deliverySet.length > 0 && (
+        <section>
+          <h2>Delivery set</h2>
+          <p class="delivery-set">
+            The routine paperwork this project also produced:{" "}
+            {project.data.deliverySet.join(", ")}.
+          </p>
+        </section>
+      )}
+
       {project.data.lessons && (
         <section>
           <h2>Lessons</h2>

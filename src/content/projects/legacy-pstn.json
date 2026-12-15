@@ -86,14 +86,16 @@
   ],
   "artifacts": [
     "port-runbook",
-    "architecture-decision-record",
-    "risk-register",
-    "communications-plan"
+    "architecture-decision-record"
   ],
   "relatedProjects": [
     "aso-telecoms",
     "aso-devices",
     "ms-teams-calling",
     "network-readiness"
+  ],
+  "deliverySet": [
+    "Communications Plan",
+    "Risk Register"
   ]
 }

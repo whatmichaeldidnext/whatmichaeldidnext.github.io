@@ -1,9 +1,0 @@
-{
-  "id": "experience-graph",
-  "name": "Experience Graph",
-  "type": "design",
-  "summary": "Interactive Cytoscape graph rendering every content record and the edges between them.",
-  "status": "completed",
-  "visibility": "public",
-  "url": "https://github.com/whatmichaeldidnext/whatmichaeldidnext.github.io"
-}

@@ -100,17 +100,8 @@
   ],
   "artifacts": [
     "msc-dissertation",
-    "proof-of-concept-application",
-    "software-architecture",
-    "research-literature-review",
-    "ethical-framework",
-    "system-design",
-    "project-proposal",
-    "msc-project-proposal",
     "portfolio-source",
-    "msc-proof-of-concept",
-    "msc-architecture",
-    "msc-literature-review"
+    "msc-proof-of-concept"
   ],
   "qualifications": [
     "msc-computer-science"
@@ -118,5 +109,16 @@
   "relatedProjects": [
     "home-lab",
     "online-portfolio"
+  ],
+  "deliverySet": [
+    "Ethical Framework",
+    "Literature Review",
+    "MSc Project Proposal",
+    "MSc System Architecture",
+    "Project Proposal",
+    "Proof-of-Concept Application",
+    "Research Literature Review",
+    "Software Architecture",
+    "System Design"
   ]
 }

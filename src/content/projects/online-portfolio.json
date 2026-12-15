@@ -88,10 +88,7 @@
     "customer-centric"
   ],
   "artifacts": [
-    "portfolio-content-model",
-    "experience-graph",
-    "experience-graph",
-    "project-case-study-template"
+    "portfolio-content-model"
   ],
   "qualifications": [
     "msc-computer-science"
@@ -116,5 +113,9 @@
       "url": "/thinking",
       "type": "internal"
     }
+  ],
+  "deliverySet": [
+    "Experience Graph",
+    "Project Case Study Template"
   ]
 }

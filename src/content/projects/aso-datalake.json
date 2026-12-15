@@ -99,20 +99,22 @@
     "operational-assurance"
   ],
   "artifacts": [
-    "programme-data-model",
-    "data-quality-framework",
-    "site-matching-engine",
-    "review-workflow",
-    "programme-dashboard-suite",
-    "data-dictionary",
-    "aso-report-suite",
-    "aso-site-matching-framework",
-    "aso-power-bi-model"
+    "programme-data-model"
   ],
   "relatedProjects": [
     "legacy-pstn",
     "aso-devices",
     "ms-teams-calling",
     "network-readiness"
+  ],
+  "deliverySet": [
+    "ASO Power BI Semantic Model",
+    "ASO Programme Reporting Suite",
+    "ASO Site Matching Framework",
+    "Data Dictionary",
+    "Data Quality Framework",
+    "Programme Dashboard Suite",
+    "Review Workflow",
+    "Site Matching Engine"
   ]
 }

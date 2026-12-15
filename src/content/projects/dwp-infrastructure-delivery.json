@@ -84,12 +84,7 @@
     "operational-resilience",
     "technical-leadership"
   ],
-  "artifacts": [
-    "delivery-plan",
-    "implementation-plan",
-    "stakeholder-reporting",
-    "risk-register"
-  ],
+  "artifacts": [],
   "qualifications": [
     "prince2-practitioner",
     "prince2-foundation",
@@ -100,5 +95,11 @@
     "gov-network-security-ddos",
     "bt-retail-delivery",
     "aso-telecoms"
+  ],
+  "deliverySet": [
+    "Delivery Plan",
+    "Implementation Plan",
+    "Risk Register",
+    "Stakeholder Reporting"
   ]
 }

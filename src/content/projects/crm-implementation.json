@@ -101,15 +101,16 @@
     "continuous-improvement",
     "systems-thinking"
   ],
-  "artifacts": [
-    "project-plan",
-    "requirements-specification",
-    "stakeholder-map",
-    "risk-register",
-    "testing-plan",
-    "training-material"
-  ],
+  "artifacts": [],
   "qualifications": [
     "apm-pmq"
+  ],
+  "deliverySet": [
+    "Project Plan",
+    "Requirements Specification",
+    "Risk Register",
+    "Stakeholder Map",
+    "Testing Plan",
+    "User Training Material"
   ]
 }

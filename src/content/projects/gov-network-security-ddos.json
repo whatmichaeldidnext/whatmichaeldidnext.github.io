@@ -91,19 +91,20 @@
     "crisis-delivery",
     "continuous-improvement"
   ],
-  "artifacts": [
-    "delivery-plan",
-    "risk-register",
-    "implementation-plan",
-    "stakeholder-reporting",
-    "security-deployment-governance",
-    "service-transition-plan"
-  ],
+  "artifacts": [],
   "qualifications": [
     "prince2-practitioner",
     "prince2-foundation"
   ],
   "relatedProjects": [
     "dwp-infrastructure-delivery"
+  ],
+  "deliverySet": [
+    "Delivery Plan",
+    "Implementation Plan",
+    "Risk Register",
+    "Security Deployment Governance",
+    "Service Transition Plan",
+    "Stakeholder Reporting"
   ]
 }

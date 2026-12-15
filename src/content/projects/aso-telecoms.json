@@ -100,18 +100,19 @@
     "continuous-improvement",
     "operational-resilience"
   ],
-  "artifacts": [
-    "programme-delivery-framework",
-    "programme-governance-model",
-    "programme-dashboard-suite",
-    "aso-delivery-framework",
-    "migration-roadmap",
-    "risk-framework",
-    "communications-strategy"
-  ],
+  "artifacts": [],
   "relatedProjects": [
     "aso-datalake",
     "aso-devices",
     "ms-teams-calling"
+  ],
+  "deliverySet": [
+    "ASO Delivery Framework",
+    "Communications Strategy",
+    "Migration Roadmap",
+    "Programme Dashboard Suite",
+    "Programme Delivery Framework",
+    "Programme Governance Model",
+    "Risk Framework"
   ]
 }

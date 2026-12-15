@@ -111,7 +111,7 @@ const graphData = {
           data-type="artifact"
           aria-pressed="false"
         >
-          <i class="legend-dot legend-artifact"></i>Evidence
+          <i class="legend-dot legend-artifact"></i>Artefacts
         </button>
         <button
           class="legend-filter"
@@ -1137,12 +1137,15 @@ const graphData = {
                   : "Private";
 
         popupContent.innerHTML = `
-          <p class="panel-eyebrow">Evidence</p>
+          <p class="panel-eyebrow">Artefact</p>
           <h2>${artifact.name}</h2>
-          <p>${artifact.summary ?? "Evidence connected to related project work."}</p>
+          <p>${artifact.claim ?? artifact.summary ?? ""}</p>
 
-          <h3>Status</h3>
-          <p>${artifact.status ?? "Not specified"}</p>
+          ${
+            artifact.summary && artifact.claim
+              ? `<h3>What it is</h3><p>${artifact.summary}</p>`
+              : ""
+          }
 
           <h3>Visibility</h3>
           <p>${visibilityLabel}</p>
@@ -1152,7 +1155,7 @@ const graphData = {
 
           ${
             artifact.url
-              ? `<a class="panel-link" href="${artifact.url}">Open evidence →</a>`
+              ? `<a class="panel-link" href="${artifact.url}">Open artefact →</a>`
               : ""
           }
         `;
