@@ -305,6 +305,10 @@ const graphData = {
           "border-width": 2,
           "border-color": "#475569",
           "font-size": "9px",
+          "text-outline-width": 2.5,
+          "text-outline-color": "#020617",
+          "text-outline-opacity": 0.9,
+          "min-zoomed-font-size": 9,
           width: "56px",
           height: "56px",
           "text-valign": "center",
@@ -472,40 +476,40 @@ const graphData = {
       animate: true,
       randomize: false,
       fit: false,
-      padding: 180,
+      padding: 60,
       quality: "proof",
 
       nodeRepulsion: (node) => {
         switch (node.data("type")) {
           case "project":
-            return 600000;
+            return 70000;
           case "domain":
-            return 300000;
+            return 34000;
           case "skill":
-            return 240000;
+            return 26000;
           case "thinking":
-            return 220000;
+            return 24000;
           case "technology":
-            return 180000;
+            return 19000;
           case "tool":
-            return 150000;
+            return 16000;
           case "artifact":
-            return 120000;
+            return 13000;
           case "qualification":
-            return 180000;
+            return 19000;
           default:
-            return 150000;
+            return 16000;
         }
       },
 
-      idealEdgeLength: 360,
-      edgeElasticity: 0.08,
-      nodeSeparation: 220,
+      idealEdgeLength: 130,
+      edgeElasticity: 0.12,
+      nodeSeparation: 80,
       nestingFactor: 1.2,
-      gravity: 0.002,
+      gravity: 0.045,
       gravityRangeCompound: 1.5,
       avoidOverlap: true,
-      avoidOverlapPadding: 55,
+      avoidOverlapPadding: 32,
     };
 
     const cy = cytoscape({
@@ -513,9 +517,33 @@ const graphData = {
       elements,
       style: graphStyle,
       layout: { name: "preset" },
+      minZoom: 0.18,
+      maxZoom: 2.5,
+      wheelSensitivity: 0.25,
     });
 
-    const visibleTypes = new Set(["project", "domain"]);
+    /*
+     * Projects and domains together are 54 nodes. That reads well on a wide
+     * canvas and not at all on a phone, where fitting them bottoms out at the
+     * minimum zoom and every label renders at about 4px. Start narrow screens
+     * on projects alone; the filters are right there to add the rest back.
+     */
+    const isNarrowViewport = () =>
+      Math.min(window.innerWidth, graphContainer.clientWidth || Infinity) < 760;
+
+    const visibleTypes = new Set(
+      isNarrowViewport() ? ["project"] : ["project", "domain"]
+    );
+
+    const syncLegendButtons = () => {
+      document.querySelectorAll(".legend-filter").forEach((button) => {
+        const on = visibleTypes.has(button.dataset.type);
+        button.classList.toggle("active", on);
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    };
+
+    syncLegendButtons();
 
     const getVisibleElements = () =>
       cy.elements().filter((element) => !element.hasClass("type-hidden"));
@@ -547,7 +575,21 @@ const graphData = {
 
       if (projects.length === 0) return;
 
-      const radius = Math.max(width, height) * 1.5;
+      /*
+       * This circle sets the whole graph's extent, and so the zoom that
+       * cy.fit() lands on. At 1.5x the viewport the fit zoom was about 0.25,
+       * which is why labels could not be read without blowing them up past
+       * the size of their own nodes. Size it to the projects instead: wide
+       * enough that they do not collide, no wider.
+       */
+      const spacingPerProject = isNarrowViewport() ? 145 : 200;
+      const minRadius =
+        (projects.length * spacingPerProject) / (Math.PI * 2);
+
+      const radius = Math.max(
+        minRadius,
+        Math.min(width, height) * 0.42
+      );
 
       projects.forEach((node, index) => {
         const angle =
@@ -633,26 +675,79 @@ const graphData = {
       });
     };
 
+    /*
+     * Cytoscape renders a label at font-size * zoom. The previous version
+     * clamped the model font-size at 16px, so at a fit zoom of ~0.25 a label
+     * rendered at about 4px. Target a rendered size instead and divide by the
+     * zoom, so a label is the same size on screen however far out you are.
+     *
+     * Constant-size labels on every node would collide, so they arrive in
+     * tiers: projects anchor the graph and are always legible, domains join
+     * on the first zoom in, and the long tail only once you are close enough
+     * to be looking at a neighbourhood rather than the whole estate.
+     */
+    /*
+     * Cytoscape renders a label at font-size * zoom, so a fixed model
+     * font-size becomes unreadable as you zoom out. Compensate, but only up to
+     * a point: past about twice native size the labels dwarf their own nodes.
+     *
+     * text-max-width is also in model units, so it has to move with the font
+     * or the text wraps a character at a time.
+     */
+    const NATIVE_LABEL_PX = {
+      project: 12,
+      domain: 11,
+      skill: 10,
+      qualification: 10,
+      thinking: 9,
+      technology: 8,
+      tool: 8,
+      artifact: 8,
+    };
+
+    const TARGET_RENDERED_PX = 11.5;
+    /* A phone fits the graph at a much lower zoom, so it needs more headroom
+       before labels stop growing. Larger labels relative to their nodes is the
+       right trade on a small screen. */
+    const MAX_COMPENSATION = isNarrowViewport() ? 2.9 : 2.1;
+
+    /* Labels arrive in tiers so the whole estate is not shouting at once. */
+    const LABEL_TIER_ZOOM = {
+      project: 0,
+      domain: 0.45,
+      skill: 0.7,
+      qualification: 0.7,
+      thinking: 0.7,
+      technology: 0.95,
+      tool: 0.95,
+      artifact: 0.95,
+    };
+
     const updateLabelSizes = () => {
       const zoom = cy.zoom();
 
-      cy.nodes().forEach((node) => {
-        const type = node.data("type");
+      cy.batch(() => {
+        cy.nodes().forEach((node) => {
+          const type = node.data("type");
+          const native = NATIVE_LABEL_PX[type] ?? 8;
+          const threshold = LABEL_TIER_ZOOM[type] ?? 0.95;
 
-        let baseSize = 9;
+          const wanted = TARGET_RENDERED_PX / zoom;
+          const fontSize = Math.min(
+            native * MAX_COMPENSATION,
+            Math.max(native, wanted)
+          );
 
-        if (type === "project") baseSize = 12;
-        if (type === "domain") baseSize = 11;
-        if (type === "skill") baseSize = 10;
-        if (type === "tool") baseSize = 8;
-        if (type === "technology") baseSize = 8;
-        if (type === "thinking") baseSize = 9;
-        if (type === "artifact") baseSize = 8;
-        if (type === "qualification") baseSize = 10;
+          node.style("font-size", fontSize);
+          node.style("text-max-width", fontSize * 8.5);
 
-        const adjustedSize = Math.max(7, Math.min(16, baseSize / zoom));
+          const visible =
+            zoom >= threshold ||
+            node.hasClass("highlighted") ||
+            node.hasClass("search-match");
 
-        node.style("font-size", adjustedSize);
+          node.style("text-opacity", visible ? 1 : 0);
+        });
       });
     };
 
@@ -665,9 +760,23 @@ const graphData = {
 
       cy.stop();
       cy.resize();
-      cy.fit(visibleNodes, 40);
-      cy.zoom(cy.zoom() * 1.08);
+
+      /*
+       * Fit, and then leave it fitted. The old 1.08 nudge after fitting was
+       * guaranteed to push the outermost nodes back off the canvas.
+       */
+      cy.fit(visibleNodes, 60);
       cy.center(visibleNodes);
+
+      /*
+       * The explore and filter panels float over the left of the canvas, so a
+       * centred graph sits partly underneath them. Shift it clear on screens
+       * wide enough for the panels to be beside the graph rather than on it.
+       */
+      if (graphContainer.clientWidth > 900) {
+        cy.panBy({ x: 120, y: 0 });
+      }
+
       updateLabelSizes();
     };
 
